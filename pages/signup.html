@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up | Virtual City</title>
+
+    <link rel="stylesheet" href="../css/auth.css">
+
+</head>
+
+<body>
+
+<div class="auth-page">
+
+    <!-- BACK TO HOME -->
+
+    <a href="../index.html" class="back-home">
+        ← Back to Home
+    </a>
+
+
+    <!-- LEFT BRANDING -->
+
+    <section class="auth-brand">
+
+        <div class="brand-content">
+
+            <a href="../index.html" class="brand-logo">
+
+                <span>◈</span>
+
+                <div>
+                    <strong>VIRTUAL CITY</strong>
+                    <small>Monitoring Platform</small>
+                </div>
+
+            </a>
+
+
+            <div class="brand-message">
+
+                <span class="brand-tag">
+                    JOIN THE PLATFORM
+                </span>
+
+                <h1>
+                    Explore.
+                    <span>Monitor.</span>
+                    Discover.
+                </h1>
+
+                <p>
+                    Create your account and get ready to explore
+                    the Virtual City Monitoring Platform.
+                </p>
+
+            </div>
+
+
+            <div class="brand-features">
+
+                <div>
+                    <span>✓</span>
+                    Explore city infrastructure
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Monitor essential services
+                </div>
+
+                <div>
+                    <span>✓</span>
+                    Access detailed dashboards
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RIGHT FORM -->
+
+    <section class="auth-form-section">
+
+        <div class="auth-card signup-card">
+
+            <div class="mobile-logo">
+
+                <span>◈</span>
+
+                <div>
+                    <strong>VIRTUAL CITY</strong>
+                    <small>Monitoring Platform</small>
+                </div>
+
+            </div>
+
+
+            <div class="form-heading">
+
+                <span class="form-tag">
+                    GET STARTED
+                </span>
+
+                <h2>
+                    Create Account
+                </h2>
+
+                <p>
+                    Create your account to continue.
+                </p>
+
+            </div>
+
+
+            <!-- SIGN UP FORM -->
+
+            <form id="signupForm"
+                  class="auth-form"
+                  novalidate>
+
+
+                <!-- FULL NAME -->
+
+                <div class="form-group">
+
+                    <label for="fullName">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                    <small class="error-message"
+                           id="nameError">
+                    </small>
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="signupEmail">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="signupEmail"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <small class="error-message"
+                           id="signupEmailError">
+                    </small>
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="signupPassword">
+                        Password
+                    </label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="signupPassword"
+                            name="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="signupPassword">
+                            Show
+                        </button>
+
+                    </div>
+
+                    <small class="password-hint">
+                        Use at least 8 characters.
+                    </small>
+
+                    <small class="error-message"
+                           id="signupPasswordError">
+                    </small>
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Confirm your password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="confirmPassword">
+                            Show
+                        </button>
+
+                    </div>
+
+                    <small class="error-message"
+                           id="confirmPasswordError">
+                    </small>
+
+                </div>
+
+
+                <!-- TERMS -->
+
+                <label class="checkbox-label terms">
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        required
+                    >
+
+                    <span>
+
+                        I agree to the
+                        <a href="#">
+                            Terms & Conditions
+                        </a>
+
+                    </span>
+
+                </label>
+
+
+                <!-- MESSAGE -->
+
+                <div id="signupMessage"
+                     class="form-message"
+                     aria-live="polite">
+                </div>
+
+
+                <!-- SUBMIT -->
+
+                <button
+                    type="submit"
+                    class="submit-button">
+
+                    Create Account
+
+                    <span>→</span>
+
+                </button>
+
+
+            </form>
+
+
+            <!-- LOGIN -->
+
+            <div class="account-switch">
+
+                <span>
+                    Already have an account?
+                </span>
+
+                <a href="login.html">
+                    Sign In
+                </a>
+
+            </div>
+
+
+            <a href="../index.html"
+               class="form-home-link">
+
+                ← Back to Home
+
+            </a>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+<script>
+const passwordButtons = document.querySelectorAll(".password-toggle");
+passwordButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        const target = document.getElementById(button.dataset.target);
+        const show = target.type === "password";
+        target.type = show ? "text" : "password";
+        button.textContent = show ? "Hide" : "Show";
+    });
+});
+
+const signupForm = document.getElementById("signupForm");
+signupForm.addEventListener("submit", async event => {
+    event.preventDefault();
+    const message = document.getElementById("signupMessage");
+    document.getElementById("nameError").textContent = "";
+    document.getElementById("signupEmailError").textContent = "";
+    document.getElementById("signupPasswordError").textContent = "";
+    document.getElementById("confirmPasswordError").textContent = "";
+    message.textContent = ""; message.classList.remove("show");
+
+    const fullName = document.getElementById("fullName").value.trim();
+    const email = document.getElementById("signupEmail").value.trim();
+    const password = document.getElementById("signupPassword").value;
+    const confirmPassword = document.getElementById("confirmPassword").value;
+    const terms = document.getElementById("terms").checked;
+    let valid = true;
+    if (!fullName) { document.getElementById("nameError").textContent = "Please enter your full name."; valid = false; }
+    if (!email) { document.getElementById("signupEmailError").textContent = "Please enter your email address."; valid = false; }
+    if (password.length < 8) { document.getElementById("signupPasswordError").textContent = "Password must contain at least 8 characters."; valid = false; }
+    if (password !== confirmPassword) { document.getElementById("confirmPasswordError").textContent = "Passwords do not match."; valid = false; }
+    if (!terms) { message.textContent = "Please agree to the Terms & Conditions."; message.classList.add("show"); valid = false; }
+    if (!valid) return;
+
+    try {
+        const response = await fetch("/api/signup", {
+            method: "POST", headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({fullName, email, password, confirmPassword})
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.message || "Unable to create account.");
+        message.textContent = data.message; message.classList.add("show");
+        setTimeout(() => window.location.href = "login.html", 900);
+    } catch (error) {
+        message.textContent = error.message; message.classList.add("show");
+    }
+});
+</script>
+
+</body>
+</html>

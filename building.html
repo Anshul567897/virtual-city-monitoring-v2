@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Facility Monitoring | Nova Nagar</title>
+
+    <link rel="stylesheet"
+          href="css/building.css">
+</head>
+
+<body>
+
+<div class="building-page">
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="building-header">
+
+    <div class="building-title">
+
+        <span class="building-category"
+              id="buildingCategory">
+            HOSPITAL
+        </span>
+
+        <h1 id="buildingName">
+            Nova Nagar CityCare Hospital
+        </h1>
+
+        <p class="building-address"
+           id="buildingAddress">
+            12 Central Avenue, Central Zone, Nova Nagar
+        </p>
+
+        <p class="last-updated">
+            Last Updated:
+            <span id="lastUpdated">
+                Updating...
+            </span>
+        </p>
+
+    </div>
+
+
+    <div class="building-status"
+         id="buildingStatus">
+
+        <span class="status-dot"></span>
+
+        <div class="status-content">
+
+            <strong id="statusText">
+                OPERATIONAL
+            </strong>
+
+            <small id="statusSubtext">
+                All systems operating normally
+            </small>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+    <!-- =====================================================
+         FOUR INFORMATION CARDS
+    ====================================================== -->
+
+    <main class="building-main">
+
+        <section class="information-grid">
+
+
+            <!-- =================================================
+                 STATIC INFORMATION
+            ================================================== -->
+
+            <section class="info-card static-card">
+
+                <div class="card-heading">
+
+                    <div class="card-icon">
+                        ℹ
+                    </div>
+
+                    <div>
+
+                        <span class="card-label">
+                            FACILITY
+                        </span>
+
+                        <h2>
+                            Static Information
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="info-list">
+
+                    <div class="info-row">
+
+                        <span>
+                            Type
+                        </span>
+
+                        <strong id="facilityType">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <span>
+                            Capacity
+                        </span>
+
+                        <strong id="facilityCapacity">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <span>
+                            Established
+                        </span>
+
+                        <strong id="facilityEstablished">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <span>
+                            Departments
+                        </span>
+
+                        <strong id="facilityDepartments">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <span>
+                            Reception
+                        </span>
+
+                        <strong id="facilityReception">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 LIVE METRICS
+            ================================================== -->
+
+            <section class="info-card live-card">
+
+                <div class="card-heading">
+
+                    <div class="card-icon live-icon">
+                        ↗
+                    </div>
+
+                    <div>
+
+                        <span class="card-label">
+                            REAL-TIME
+                        </span>
+
+                        <h2>
+                            Live Metrics
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="live-metrics"
+                     id="liveMetrics">
+
+                    <div class="metric-loading">
+                        Loading live metrics...
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 LOCATION
+            ================================================== -->
+
+            <section class="info-card location-card">
+
+                <div class="card-heading">
+
+                    <div class="card-icon">
+                        ⌖
+                    </div>
+
+                    <div>
+
+                        <span class="card-label">
+                            GEOGRAPHIC DETAILS
+                        </span>
+
+                        <h2>
+                            Location
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="info-list">
+
+                    <div class="info-row">
+
+                        <span>
+                            Latitude
+                        </span>
+
+                        <strong id="latitude">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <span>
+                            Longitude
+                        </span>
+
+                        <strong id="longitude">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <span>
+                            Zone
+                        </span>
+
+                        <strong id="locationZone">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <span>
+                            Sector
+                        </span>
+
+                        <strong id="locationSector">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="info-row">
+
+                        <span>
+                            Elevation
+                        </span>
+
+                        <strong id="locationElevation">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 FACILITY HEAD
+            ================================================== -->
+
+            <section class="info-card facility-head-card">
+
+                <div class="card-heading">
+
+                    <div class="card-icon">
+                        👤
+                    </div>
+
+                    <div>
+
+                        <span class="card-label">
+                            MANAGEMENT
+                        </span>
+
+                        <h2>
+                            Facility Head
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="facility-head">
+
+                    <div class="head-avatar"
+                         id="headInitials">
+                        —
+                    </div>
+
+
+                    <div class="head-details">
+
+                        <strong id="headName">
+                            —
+                        </strong>
+
+                        <span id="headDesignation">
+                            —
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="head-contact">
+
+                    <div class="contact-row">
+
+                        <span>
+                            ☎
+                        </span>
+
+                        <strong id="headPhone">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="contact-row">
+
+                        <span>
+                            ✉
+                        </span>
+
+                        <strong id="headEmail">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="availability"
+                     id="headAvailability">
+
+                    <span class="availability-dot"></span>
+
+                    <span id="availabilityText">
+                        —
+                    </span>
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- =====================================================
+             LIVE TRENDS
+        ====================================================== -->
+
+        <section class="trends-card">
+
+            <div class="trends-header">
+
+                <div>
+
+                    <span class="card-label">
+                        REAL-TIME MONITORING
+                    </span>
+
+                    <h2>
+                        Live Trends
+                    </h2>
+
+                    <p>
+                        Rolling live readings updated every 5 seconds.
+                    </p>
+
+                </div>
+
+
+                <div class="trend-indicator">
+
+                    <span class="live-pulse"></span>
+
+                    LIVE
+
+                </div>
+
+            </div>
+
+
+            <div class="trend-grid">
+
+                <!-- GRAPH 1 -->
+
+                <div class="trend-chart">
+
+                    <div class="chart-header">
+
+                        <div>
+
+                            <span id="trendTitle1">
+                                Primary Metric
+                            </span>
+
+                            <strong id="trendCurrent1">
+                                —
+                            </strong>
+
+                        </div>
+
+                        <span id="trendStatus1"
+                              class="trend-status">
+                            NORMAL
+                        </span>
+
+                    </div>
+
+
+                    <div class="chart-area">
+
+                        <canvas id="trendChart1">
+                        </canvas>
+
+                    </div>
+
+
+                    <div class="chart-axis">
+
+                        <span>
+                            Previous readings
+                        </span>
+
+                        <span>
+                            Current
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GRAPH 2 -->
+
+                <div class="trend-chart">
+
+                    <div class="chart-header">
+
+                        <div>
+
+                            <span id="trendTitle2">
+                                Secondary Metric
+                            </span>
+
+                            <strong id="trendCurrent2">
+                                —
+                            </strong>
+
+                        </div>
+
+                        <span id="trendStatus2"
+                              class="trend-status">
+                            NORMAL
+                        </span>
+
+                    </div>
+
+
+                    <div class="chart-area">
+
+                        <canvas id="trendChart2">
+                        </canvas>
+
+                    </div>
+
+
+                    <div class="chart-axis">
+
+                        <span>
+                            Previous readings
+                        </span>
+
+                        <span>
+                            Current
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="building-footer">
+
+        <span>
+            NOVA NAGAR SMART CITY MONITORING PLATFORM
+        </span>
+
+        <a href="city.html">
+            ← Return to City Overview
+        </a>
+
+    </footer>
+
+</div>
+
+
+<script src="js/building.js"></script>
+
+</body>
+
+</html>

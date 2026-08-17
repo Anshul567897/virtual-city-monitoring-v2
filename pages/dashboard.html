@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>City Overview | Virtual City</title>
+
+    <link rel="stylesheet"
+          href="../css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <header class="dashboard-header">
+
+        <div>
+
+            <div class="page-label">
+                SMART CITY MONITORING
+            </div>
+
+            <h1>City Overview</h1>
+
+            <p>
+                Real-time overview of city infrastructure
+                and essential services.
+            </p>
+
+        </div>
+
+
+        <div class="environment-status">
+
+        <div class="environment-card">
+
+            <span class="environment-icon">🌡</span>
+
+            <div>
+                <small>TEMPERATURE</small>
+                <strong id="dashboardTemperature">-- °C</strong>
+            </div>
+
+        </div>
+
+
+        <div class="environment-card">
+
+            <span class="environment-icon">🌫</span>
+
+            <div>
+                <small>AIR QUALITY</small>
+                <strong id="dashboardAQI">-- AQI</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+    </header>
+
+
+    <!-- =========================================
+         KPI CARDS
+    ========================================== -->
+
+    <section class="overview-cards">
+
+        <div class="overview-card">
+
+            <div class="card-icon">🏙️</div>
+
+            <div>
+
+                <span>City Status</span>
+
+                <strong id="cityStatus">
+                    Operational
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="overview-card">
+
+            <div class="card-icon">🏢</div>
+
+            <div>
+
+                <span>Active Services</span>
+
+                <strong>
+                    <span id="activeServices">11</span>
+                    / 11
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="overview-card">
+
+            <div class="card-icon">⚠️</div>
+
+            <div>
+
+                <span>Active Alerts</span>
+
+                <strong id="activeAlerts">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="overview-card">
+
+            <div class="card-icon">👥</div>
+
+            <div>
+
+                <span>Population</span>
+
+                <strong>57,384</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         MAIN TWO COLUMN AREA
+    ========================================== -->
+
+    <main class="main-grid">
+
+
+        <!-- =====================================
+             SERVICE STATUS
+        ====================================== -->
+
+        <section class="panel service-panel">
+
+            <div class="panel-header">
+
+                <div>
+
+                    <span class="panel-label">
+                        CITY INFRASTRUCTURE
+                    </span>
+
+                    <h2>Service Status</h2>
+
+                </div>
+
+                <span class="service-count"
+                      id="serviceCount">
+                    11 Services
+                </span>
+
+            </div>
+
+
+            <div class="service-grid"
+                 id="serviceGrid">
+
+                <!-- Services inserted by JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             RECENT ALERTS
+        ====================================== -->
+
+        <section class="panel alerts-panel">
+
+            <div class="panel-header">
+
+                <div>
+
+                    <span class="panel-label">
+                        MONITORING
+                    </span>
+
+                    <h2>Recent Alerts</h2>
+
+                </div>
+
+                <span class="alert-count"
+                      id="alertCount">
+                    0 Active
+                </span>
+
+            </div>
+
+
+            <div class="alerts-list"
+                 id="alertsList">
+
+                <div class="empty-alerts">
+
+                    <div class="empty-icon">
+                        ✓
+                    </div>
+
+                    <strong>
+                        No active alerts
+                    </strong>
+
+                    <span>
+                        All monitored services are operating normally.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         QUICK STATISTICS
+    ========================================== -->
+
+    <section class="statistics-panel panel">
+
+        <div class="statistics-header">
+
+            <div>
+
+                <span class="panel-label">
+                    CITY METRICS
+                </span>
+
+                <h2>Quick Statistics</h2>
+
+            </div>
+
+
+            <div class="carousel-controls">
+
+                <button id="previousStats"
+                        aria-label="Previous statistics">
+                    ‹
+                </button>
+
+                <div class="carousel-dots"
+                     id="carouselDots">
+                </div>
+
+                <button id="nextStats"
+                        aria-label="Next statistics">
+                    ›
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="statistics-grid"
+             id="statisticsGrid">
+
+            <!-- Statistics inserted by JavaScript -->
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="dashboard-footer">
+
+        <span>
+            VIRTUAL CITY MONITORING PLATFORM
+        </span>
+
+        <a href="../city.html">
+            ← Back to City Map
+        </a>
+
+    </footer>
+
+</div>
+
+
+<script src="../js/dashboard.js"></script>
+
+</body>
+
+</html>

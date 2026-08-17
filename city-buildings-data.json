@@ -1,0 +1,3981 @@
+[
+  {
+    "buildingId": "hospital-01",
+    "name": "City Hospital 01",
+    "category": "hospital",
+    "location": {
+      "lat": 22.301895,
+      "lng": 73.203497
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalBeds": 134,
+      "icuBeds": 39,
+      "established": 2010,
+      "specialties": [
+        "General",
+        "Trauma"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 0,
+      "ambulancesAvailable": 5,
+      "staffOnDuty": 51,
+      "emergencyCasesToday": 57,
+      "oxygenLevelPercent": 75
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-02",
+    "name": "City Hospital 02",
+    "category": "hospital",
+    "location": {
+      "lat": 22.324671,
+      "lng": 73.211404
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalBeds": 282,
+      "icuBeds": 14,
+      "established": 1990,
+      "specialties": [
+        "Cardiac",
+        "General"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 21,
+      "ambulancesAvailable": 8,
+      "staffOnDuty": 72,
+      "emergencyCasesToday": 51,
+      "oxygenLevelPercent": 62
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-03",
+    "name": "City Hospital 03",
+    "category": "hospital",
+    "location": {
+      "lat": 22.287331000000002,
+      "lng": 73.204387
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalBeds": 303,
+      "icuBeds": 25,
+      "established": 2013,
+      "specialties": [
+        "General",
+        "Trauma"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 34,
+      "ambulancesAvailable": 4,
+      "staffOnDuty": 20,
+      "emergencyCasesToday": 50,
+      "oxygenLevelPercent": 94
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-04",
+    "name": "City Hospital 04",
+    "category": "hospital",
+    "location": {
+      "lat": 22.343458000000002,
+      "lng": 73.163789
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "totalBeds": 246,
+      "icuBeds": 24,
+      "established": 2013,
+      "specialties": [
+        "Cardiac",
+        "General"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 10,
+      "ambulancesAvailable": 1,
+      "staffOnDuty": 104,
+      "emergencyCasesToday": 26,
+      "oxygenLevelPercent": 95
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-05",
+    "name": "City Hospital 05",
+    "category": "hospital",
+    "location": {
+      "lat": 22.285936,
+      "lng": 73.15313699999999
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "totalBeds": 97,
+      "icuBeds": 16,
+      "established": 1987,
+      "specialties": [
+        "General",
+        "Trauma"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 33,
+      "ambulancesAvailable": 0,
+      "staffOnDuty": 73,
+      "emergencyCasesToday": 39,
+      "oxygenLevelPercent": 87
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-06",
+    "name": "City Hospital 06",
+    "category": "hospital",
+    "location": {
+      "lat": 22.334501,
+      "lng": 73.155638
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalBeds": 295,
+      "icuBeds": 15,
+      "established": 1990,
+      "specialties": [
+        "Cardiac",
+        "General"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 27,
+      "ambulancesAvailable": 3,
+      "staffOnDuty": 106,
+      "emergencyCasesToday": 6,
+      "oxygenLevelPercent": 78
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-07",
+    "name": "City Hospital 07",
+    "category": "hospital",
+    "location": {
+      "lat": 22.306932999999997,
+      "lng": 73.208645
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalBeds": 288,
+      "icuBeds": 10,
+      "established": 1984,
+      "specialties": [
+        "Pediatric",
+        "General",
+        "ICU"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 1,
+      "ambulancesAvailable": 2,
+      "staffOnDuty": 68,
+      "emergencyCasesToday": 32,
+      "oxygenLevelPercent": 86
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-08",
+    "name": "City Hospital 08",
+    "category": "hospital",
+    "location": {
+      "lat": 22.340289000000002,
+      "lng": 73.22145099999999
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalBeds": 311,
+      "icuBeds": 37,
+      "established": 1973,
+      "specialties": [
+        "General",
+        "Trauma"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 5,
+      "ambulancesAvailable": 2,
+      "staffOnDuty": 39,
+      "emergencyCasesToday": 39,
+      "oxygenLevelPercent": 93
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-09",
+    "name": "City Hospital 09",
+    "category": "hospital",
+    "location": {
+      "lat": 22.297116,
+      "lng": 73.194226
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "totalBeds": 163,
+      "icuBeds": 30,
+      "established": 2005,
+      "specialties": [
+        "General",
+        "Trauma"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 21,
+      "ambulancesAvailable": 1,
+      "staffOnDuty": 111,
+      "emergencyCasesToday": 50,
+      "oxygenLevelPercent": 92
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-10",
+    "name": "City Hospital 10",
+    "category": "hospital",
+    "location": {
+      "lat": 22.326138,
+      "lng": 73.195322
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalBeds": 300,
+      "icuBeds": 19,
+      "established": 2015,
+      "specialties": [
+        "Pediatric",
+        "General",
+        "ICU"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 35,
+      "ambulancesAvailable": 2,
+      "staffOnDuty": 118,
+      "emergencyCasesToday": 42,
+      "oxygenLevelPercent": 77
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-11",
+    "name": "City Hospital 11",
+    "category": "hospital",
+    "location": {
+      "lat": 22.344632,
+      "lng": 73.21419999999999
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalBeds": 283,
+      "icuBeds": 38,
+      "established": 2012,
+      "specialties": [
+        "Pediatric",
+        "General",
+        "ICU"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 15,
+      "ambulancesAvailable": 2,
+      "staffOnDuty": 40,
+      "emergencyCasesToday": 48,
+      "oxygenLevelPercent": 80
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-12",
+    "name": "City Hospital 12",
+    "category": "hospital",
+    "location": {
+      "lat": 22.305412,
+      "lng": 73.178955
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "totalBeds": 221,
+      "icuBeds": 14,
+      "established": 2011,
+      "specialties": [
+        "Cardiac",
+        "General"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 4,
+      "ambulancesAvailable": 0,
+      "staffOnDuty": 99,
+      "emergencyCasesToday": 45,
+      "oxygenLevelPercent": 68
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-13",
+    "name": "City Hospital 13",
+    "category": "hospital",
+    "location": {
+      "lat": 22.281602000000003,
+      "lng": 73.170942
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "totalBeds": 311,
+      "icuBeds": 33,
+      "established": 2002,
+      "specialties": [
+        "Pediatric",
+        "General",
+        "ICU"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 14,
+      "ambulancesAvailable": 8,
+      "staffOnDuty": 132,
+      "emergencyCasesToday": 19,
+      "oxygenLevelPercent": 62
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-14",
+    "name": "City Hospital 14",
+    "category": "hospital",
+    "location": {
+      "lat": 22.345654,
+      "lng": 73.208286
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalBeds": 112,
+      "icuBeds": 27,
+      "established": 1995,
+      "specialties": [
+        "Cardiac",
+        "General"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 29,
+      "ambulancesAvailable": 0,
+      "staffOnDuty": 44,
+      "emergencyCasesToday": 59,
+      "oxygenLevelPercent": 84
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "hospital-15",
+    "name": "City Hospital 15",
+    "category": "hospital",
+    "location": {
+      "lat": 22.318080000000002,
+      "lng": 73.15589299999999
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "totalBeds": 338,
+      "icuBeds": 18,
+      "established": 1986,
+      "specialties": [
+        "Cardiac",
+        "General"
+      ]
+    },
+    "baselineMetrics": {
+      "bedsOccupied": null,
+      "icuAvailable": 19,
+      "ambulancesAvailable": 6,
+      "staffOnDuty": 138,
+      "emergencyCasesToday": 8,
+      "oxygenLevelPercent": 74
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-01",
+    "name": "Police Station 01",
+    "category": "police",
+    "location": {
+      "lat": 22.33016,
+      "lng": 73.214097
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 5,
+      "established": 1995
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 26,
+      "patrolCarsAvailable": 14,
+      "activeIncidents": 5,
+      "crimeRateIndex": 88,
+      "avgResponseTimeMin": 7
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-02",
+    "name": "Police Station 02",
+    "category": "police",
+    "location": {
+      "lat": 22.320081,
+      "lng": 73.178712
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 13,
+      "established": 1961
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 52,
+      "patrolCarsAvailable": 3,
+      "activeIncidents": 2,
+      "crimeRateIndex": 75,
+      "avgResponseTimeMin": 4
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-03",
+    "name": "Police Station 03",
+    "category": "police",
+    "location": {
+      "lat": 22.34155,
+      "lng": 73.177969
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 2,
+      "established": 1965
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 55,
+      "patrolCarsAvailable": 10,
+      "activeIncidents": 10,
+      "crimeRateIndex": 20,
+      "avgResponseTimeMin": 15
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-04",
+    "name": "Police Station 04",
+    "category": "police",
+    "location": {
+      "lat": 22.326279,
+      "lng": 73.165241
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 12,
+      "established": 2001
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 24,
+      "patrolCarsAvailable": 3,
+      "activeIncidents": 9,
+      "crimeRateIndex": 16,
+      "avgResponseTimeMin": 3
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-05",
+    "name": "Police Station 05",
+    "category": "police",
+    "location": {
+      "lat": 22.311783,
+      "lng": 73.214835
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 9,
+      "established": 1985
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 32,
+      "patrolCarsAvailable": 14,
+      "activeIncidents": 1,
+      "crimeRateIndex": 87,
+      "avgResponseTimeMin": 12
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-06",
+    "name": "Police Station 06",
+    "category": "police",
+    "location": {
+      "lat": 22.342791,
+      "lng": 73.20223800000001
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 12,
+      "established": 1991
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 49,
+      "patrolCarsAvailable": 15,
+      "activeIncidents": 3,
+      "crimeRateIndex": 92,
+      "avgResponseTimeMin": 7
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-07",
+    "name": "Police Station 07",
+    "category": "police",
+    "location": {
+      "lat": 22.294114999999998,
+      "lng": 73.19288
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 4,
+      "established": 2010
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 18,
+      "patrolCarsAvailable": 11,
+      "activeIncidents": 1,
+      "crimeRateIndex": 13,
+      "avgResponseTimeMin": 7
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-08",
+    "name": "Police Station 08",
+    "category": "police",
+    "location": {
+      "lat": 22.307313,
+      "lng": 73.19947499999999
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 13,
+      "established": 1982
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 21,
+      "patrolCarsAvailable": 4,
+      "activeIncidents": 10,
+      "crimeRateIndex": 72,
+      "avgResponseTimeMin": 14
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-09",
+    "name": "Police Station 09",
+    "category": "police",
+    "location": {
+      "lat": 22.341086,
+      "lng": 73.151284
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 7,
+      "established": 1976
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 11,
+      "patrolCarsAvailable": 2,
+      "activeIncidents": 0,
+      "crimeRateIndex": 77,
+      "avgResponseTimeMin": 11
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-10",
+    "name": "Police Station 10",
+    "category": "police",
+    "location": {
+      "lat": 22.303692,
+      "lng": 73.194039
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 10,
+      "established": 2003
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 52,
+      "patrolCarsAvailable": 10,
+      "activeIncidents": 6,
+      "crimeRateIndex": 22,
+      "avgResponseTimeMin": 20
+    },
+    "lastUpdated": "2026-08-03T08:48:26.670Z"
+  },
+  {
+    "buildingId": "police-11",
+    "name": "Police Station 11",
+    "category": "police",
+    "location": {
+      "lat": 22.278724999999998,
+      "lng": 73.194828
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 12,
+      "established": 1974
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 17,
+      "patrolCarsAvailable": 11,
+      "activeIncidents": 2,
+      "crimeRateIndex": 40,
+      "avgResponseTimeMin": 8
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "police-12",
+    "name": "Police Station 12",
+    "category": "police",
+    "location": {
+      "lat": 22.300611999999997,
+      "lng": 73.17002500000001
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 4,
+      "established": 1969
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 56,
+      "patrolCarsAvailable": 9,
+      "activeIncidents": 6,
+      "crimeRateIndex": 23,
+      "avgResponseTimeMin": 19
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "police-13",
+    "name": "Police Station 13",
+    "category": "police",
+    "location": {
+      "lat": 22.346846000000003,
+      "lng": 73.148944
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 4,
+      "established": 1967
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 33,
+      "patrolCarsAvailable": 11,
+      "activeIncidents": 10,
+      "crimeRateIndex": 56,
+      "avgResponseTimeMin": 8
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "police-14",
+    "name": "Police Station 14",
+    "category": "police",
+    "location": {
+      "lat": 22.342308,
+      "lng": 73.193794
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 10,
+      "established": 1985
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 42,
+      "patrolCarsAvailable": 12,
+      "activeIncidents": 10,
+      "crimeRateIndex": 94,
+      "avgResponseTimeMin": 19
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "police-15",
+    "name": "Police Station 15",
+    "category": "police",
+    "location": {
+      "lat": 22.321945,
+      "lng": 73.18977799999999
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "jurisdictionAreaKm2": 11,
+      "established": 1963
+    },
+    "baselineMetrics": {
+      "officersOnDuty": 50,
+      "patrolCarsAvailable": 15,
+      "activeIncidents": 3,
+      "crimeRateIndex": 28,
+      "avgResponseTimeMin": 6
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-01",
+    "name": "Fire Station 01",
+    "category": "fire",
+    "location": {
+      "lat": 22.340163,
+      "lng": 73.145361
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1990,
+      "vehicleBays": 7
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 3,
+      "firefightersOnDuty": 25,
+      "activeCalls": 0,
+      "avgResponseTimeMin": 13,
+      "waterReservePercent": 98
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-02",
+    "name": "Fire Station 02",
+    "category": "fire",
+    "location": {
+      "lat": 22.308377999999998,
+      "lng": 73.214459
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "established": 1988,
+      "vehicleBays": 3
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 1,
+      "firefightersOnDuty": 13,
+      "activeCalls": 4,
+      "avgResponseTimeMin": 9,
+      "waterReservePercent": 54
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-03",
+    "name": "Fire Station 03",
+    "category": "fire",
+    "location": {
+      "lat": 22.341051,
+      "lng": 73.179961
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "established": 1997,
+      "vehicleBays": 3
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 6,
+      "firefightersOnDuty": 35,
+      "activeCalls": 5,
+      "avgResponseTimeMin": 12,
+      "waterReservePercent": 92
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-04",
+    "name": "Fire Station 04",
+    "category": "fire",
+    "location": {
+      "lat": 22.342254,
+      "lng": 73.194604
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1989,
+      "vehicleBays": 7
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 1,
+      "firefightersOnDuty": 34,
+      "activeCalls": 3,
+      "avgResponseTimeMin": 11,
+      "waterReservePercent": 84
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-05",
+    "name": "Fire Station 05",
+    "category": "fire",
+    "location": {
+      "lat": 22.288269,
+      "lng": 73.17551399999999
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "established": 1966,
+      "vehicleBays": 8
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 4,
+      "firefightersOnDuty": 24,
+      "activeCalls": 2,
+      "avgResponseTimeMin": 7,
+      "waterReservePercent": 54
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-06",
+    "name": "Fire Station 06",
+    "category": "fire",
+    "location": {
+      "lat": 22.344797,
+      "lng": 73.198721
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1970,
+      "vehicleBays": 4
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 4,
+      "firefightersOnDuty": 17,
+      "activeCalls": 3,
+      "avgResponseTimeMin": 7,
+      "waterReservePercent": 59
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-07",
+    "name": "Fire Station 07",
+    "category": "fire",
+    "location": {
+      "lat": 22.347917,
+      "lng": 73.160651
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "established": 1977,
+      "vehicleBays": 6
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 2,
+      "firefightersOnDuty": 32,
+      "activeCalls": 5,
+      "avgResponseTimeMin": 12,
+      "waterReservePercent": 89
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-08",
+    "name": "Fire Station 08",
+    "category": "fire",
+    "location": {
+      "lat": 22.2828,
+      "lng": 73.17910099999999
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "established": 1987,
+      "vehicleBays": 3
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 3,
+      "firefightersOnDuty": 25,
+      "activeCalls": 4,
+      "avgResponseTimeMin": 5,
+      "waterReservePercent": 98
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-09",
+    "name": "Fire Station 09",
+    "category": "fire",
+    "location": {
+      "lat": 22.281433,
+      "lng": 73.15562100000001
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1985,
+      "vehicleBays": 5
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 6,
+      "firefightersOnDuty": 39,
+      "activeCalls": 4,
+      "avgResponseTimeMin": 7,
+      "waterReservePercent": 67
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-10",
+    "name": "Fire Station 10",
+    "category": "fire",
+    "location": {
+      "lat": 22.342,
+      "lng": 73.183716
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "established": 1981,
+      "vehicleBays": 4
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 3,
+      "firefightersOnDuty": 29,
+      "activeCalls": 1,
+      "avgResponseTimeMin": 7,
+      "waterReservePercent": 74
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-11",
+    "name": "Fire Station 11",
+    "category": "fire",
+    "location": {
+      "lat": 22.289703,
+      "lng": 73.20459199999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1986,
+      "vehicleBays": 3
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 6,
+      "firefightersOnDuty": 26,
+      "activeCalls": 0,
+      "avgResponseTimeMin": 6,
+      "waterReservePercent": 91
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-12",
+    "name": "Fire Station 12",
+    "category": "fire",
+    "location": {
+      "lat": 22.318230999999997,
+      "lng": 73.21592700000001
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "established": 2012,
+      "vehicleBays": 5
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 5,
+      "firefightersOnDuty": 30,
+      "activeCalls": 2,
+      "avgResponseTimeMin": 14,
+      "waterReservePercent": 69
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-13",
+    "name": "Fire Station 13",
+    "category": "fire",
+    "location": {
+      "lat": 22.313304000000002,
+      "lng": 73.193378
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1973,
+      "vehicleBays": 5
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 3,
+      "firefightersOnDuty": 8,
+      "activeCalls": 2,
+      "avgResponseTimeMin": 14,
+      "waterReservePercent": 74
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-14",
+    "name": "Fire Station 14",
+    "category": "fire",
+    "location": {
+      "lat": 22.323803,
+      "lng": 73.212606
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "established": 1976,
+      "vehicleBays": 4
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 5,
+      "firefightersOnDuty": 34,
+      "activeCalls": 5,
+      "avgResponseTimeMin": 13,
+      "waterReservePercent": 84
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "fire-15",
+    "name": "Fire Station 15",
+    "category": "fire",
+    "location": {
+      "lat": 22.324840000000002,
+      "lng": 73.16135499999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1972,
+      "vehicleBays": 6
+    },
+    "baselineMetrics": {
+      "firetrucksAvailable": 1,
+      "firefightersOnDuty": 8,
+      "activeCalls": 2,
+      "avgResponseTimeMin": 10,
+      "waterReservePercent": 48
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-01",
+    "name": "Power Plant 01",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.32209,
+      "lng": 73.189681
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "capacityMW": 394,
+      "fuelType": "Natural Gas"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 92,
+      "fuelReservePercent": 82,
+      "emissionLevelPpm": 230,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-02",
+    "name": "Power Plant 02",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.280762,
+      "lng": 73.20279000000001
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "capacityMW": 636,
+      "fuelType": "Solar"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 88,
+      "fuelReservePercent": 36,
+      "emissionLevelPpm": 333,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-03",
+    "name": "Power Plant 03",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.316482,
+      "lng": 73.18360200000001
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "capacityMW": 361,
+      "fuelType": "Natural Gas"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 84,
+      "fuelReservePercent": 30,
+      "emissionLevelPpm": 316,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-04",
+    "name": "Power Plant 04",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.319816,
+      "lng": 73.165615
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "capacityMW": 390,
+      "fuelType": "Natural Gas"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 53,
+      "fuelReservePercent": 45,
+      "emissionLevelPpm": 90,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-05",
+    "name": "Power Plant 05",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.277282,
+      "lng": 73.21450999999999
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "capacityMW": 1272,
+      "fuelType": "Hydro"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 51,
+      "fuelReservePercent": 74,
+      "emissionLevelPpm": 368,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-06",
+    "name": "Power Plant 06",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.342246,
+      "lng": 73.18227300000001
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "capacityMW": 1446,
+      "fuelType": "Solar"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 76,
+      "fuelReservePercent": 46,
+      "emissionLevelPpm": 117,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-07",
+    "name": "Power Plant 07",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.280165,
+      "lng": 73.205102
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "capacityMW": 639,
+      "fuelType": "Solar"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 93,
+      "fuelReservePercent": 76,
+      "emissionLevelPpm": 248,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-08",
+    "name": "Power Plant 08",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.276145000000003,
+      "lng": 73.185786
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "capacityMW": 1350,
+      "fuelType": "Solar"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 67,
+      "fuelReservePercent": 27,
+      "emissionLevelPpm": 190,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-09",
+    "name": "Power Plant 09",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.275424,
+      "lng": 73.185837
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "capacityMW": 430,
+      "fuelType": "Nuclear"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 72,
+      "fuelReservePercent": 44,
+      "emissionLevelPpm": 225,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-10",
+    "name": "Power Plant 10",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.314958,
+      "lng": 73.173535
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "capacityMW": 895,
+      "fuelType": "Natural Gas"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 84,
+      "fuelReservePercent": 53,
+      "emissionLevelPpm": 335,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-11",
+    "name": "Power Plant 11",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.348952999999998,
+      "lng": 73.17293199999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "capacityMW": 1030,
+      "fuelType": "Natural Gas"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 90,
+      "fuelReservePercent": 59,
+      "emissionLevelPpm": 51,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-12",
+    "name": "Power Plant 12",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.297200999999998,
+      "lng": 73.161606
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "capacityMW": 986,
+      "fuelType": "Nuclear"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 57,
+      "fuelReservePercent": 27,
+      "emissionLevelPpm": 288,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-13",
+    "name": "Power Plant 13",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.347691,
+      "lng": 73.190979
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "capacityMW": 770,
+      "fuelType": "Hydro"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 54,
+      "fuelReservePercent": 98,
+      "emissionLevelPpm": 15,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-14",
+    "name": "Power Plant 14",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.317292000000002,
+      "lng": 73.175625
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "capacityMW": 1085,
+      "fuelType": "Nuclear"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 89,
+      "fuelReservePercent": 40,
+      "emissionLevelPpm": 139,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "powerplant-15",
+    "name": "Power Plant 15",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.277517,
+      "lng": 73.161296
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "capacityMW": 1456,
+      "fuelType": "Hydro"
+    },
+    "baselineMetrics": {
+      "currentOutputMW": null,
+      "loadPercent": 68,
+      "fuelReservePercent": 43,
+      "emissionLevelPpm": 11,
+      "gridFrequencyHz": 50
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-01",
+    "name": "City Park 01",
+    "category": "park",
+    "location": {
+      "lat": 22.303279,
+      "lng": 73.207301
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "areaHectares": 7,
+      "established": 2008
+    },
+    "baselineMetrics": {
+      "visitorsToday": 1403,
+      "cleanlinessScore": 72,
+      "securityPatrolsActive": 4,
+      "facilitiesOperationalPercent": 98
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-02",
+    "name": "City Park 02",
+    "category": "park",
+    "location": {
+      "lat": 22.330629,
+      "lng": 73.189486
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "areaHectares": 18,
+      "established": 1967
+    },
+    "baselineMetrics": {
+      "visitorsToday": 1596,
+      "cleanlinessScore": 55,
+      "securityPatrolsActive": 4,
+      "facilitiesOperationalPercent": 97
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-03",
+    "name": "City Park 03",
+    "category": "park",
+    "location": {
+      "lat": 22.317735000000003,
+      "lng": 73.16534300000001
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "areaHectares": 11,
+      "established": 1955
+    },
+    "baselineMetrics": {
+      "visitorsToday": 1616,
+      "cleanlinessScore": 88,
+      "securityPatrolsActive": 3,
+      "facilitiesOperationalPercent": 70
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-04",
+    "name": "City Park 04",
+    "category": "park",
+    "location": {
+      "lat": 22.347811,
+      "lng": 73.186542
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "areaHectares": 17,
+      "established": 1959
+    },
+    "baselineMetrics": {
+      "visitorsToday": 92,
+      "cleanlinessScore": 95,
+      "securityPatrolsActive": 4,
+      "facilitiesOperationalPercent": 74
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-05",
+    "name": "City Park 05",
+    "category": "park",
+    "location": {
+      "lat": 22.317205,
+      "lng": 73.189865
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "areaHectares": 11,
+      "established": 1952
+    },
+    "baselineMetrics": {
+      "visitorsToday": 408,
+      "cleanlinessScore": 90,
+      "securityPatrolsActive": 0,
+      "facilitiesOperationalPercent": 83
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-06",
+    "name": "City Park 06",
+    "category": "park",
+    "location": {
+      "lat": 22.330346,
+      "lng": 73.167006
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "areaHectares": 10,
+      "established": 1967
+    },
+    "baselineMetrics": {
+      "visitorsToday": 2365,
+      "cleanlinessScore": 76,
+      "securityPatrolsActive": 2,
+      "facilitiesOperationalPercent": 81
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-07",
+    "name": "City Park 07",
+    "category": "park",
+    "location": {
+      "lat": 22.298046,
+      "lng": 73.187383
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "areaHectares": 6,
+      "established": 2008
+    },
+    "baselineMetrics": {
+      "visitorsToday": 2921,
+      "cleanlinessScore": 95,
+      "securityPatrolsActive": 3,
+      "facilitiesOperationalPercent": 73
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-08",
+    "name": "City Park 08",
+    "category": "park",
+    "location": {
+      "lat": 22.329906,
+      "lng": 73.187252
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "areaHectares": 20,
+      "established": 1979
+    },
+    "baselineMetrics": {
+      "visitorsToday": 73,
+      "cleanlinessScore": 54,
+      "securityPatrolsActive": 2,
+      "facilitiesOperationalPercent": 77
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-09",
+    "name": "City Park 09",
+    "category": "park",
+    "location": {
+      "lat": 22.331078,
+      "lng": 73.171414
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "areaHectares": 20,
+      "established": 2018
+    },
+    "baselineMetrics": {
+      "visitorsToday": 2467,
+      "cleanlinessScore": 99,
+      "securityPatrolsActive": 3,
+      "facilitiesOperationalPercent": 74
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-10",
+    "name": "City Park 10",
+    "category": "park",
+    "location": {
+      "lat": 22.340805,
+      "lng": 73.188068
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "areaHectares": 9,
+      "established": 1991
+    },
+    "baselineMetrics": {
+      "visitorsToday": 2082,
+      "cleanlinessScore": 73,
+      "securityPatrolsActive": 1,
+      "facilitiesOperationalPercent": 74
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-11",
+    "name": "City Park 11",
+    "category": "park",
+    "location": {
+      "lat": 22.27569,
+      "lng": 73.16257399999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "areaHectares": 11,
+      "established": 2017
+    },
+    "baselineMetrics": {
+      "visitorsToday": 1173,
+      "cleanlinessScore": 78,
+      "securityPatrolsActive": 3,
+      "facilitiesOperationalPercent": 80
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-12",
+    "name": "City Park 12",
+    "category": "park",
+    "location": {
+      "lat": 22.307703,
+      "lng": 73.17200600000001
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "areaHectares": 10,
+      "established": 1953
+    },
+    "baselineMetrics": {
+      "visitorsToday": 1948,
+      "cleanlinessScore": 62,
+      "securityPatrolsActive": 0,
+      "facilitiesOperationalPercent": 99
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-13",
+    "name": "City Park 13",
+    "category": "park",
+    "location": {
+      "lat": 22.330671000000002,
+      "lng": 73.147602
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "areaHectares": 15,
+      "established": 1964
+    },
+    "baselineMetrics": {
+      "visitorsToday": 2427,
+      "cleanlinessScore": 76,
+      "securityPatrolsActive": 0,
+      "facilitiesOperationalPercent": 89
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-14",
+    "name": "City Park 14",
+    "category": "park",
+    "location": {
+      "lat": 22.308282000000002,
+      "lng": 73.198262
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "areaHectares": 2,
+      "established": 2010
+    },
+    "baselineMetrics": {
+      "visitorsToday": 950,
+      "cleanlinessScore": 74,
+      "securityPatrolsActive": 2,
+      "facilitiesOperationalPercent": 95
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "park-15",
+    "name": "City Park 15",
+    "category": "park",
+    "location": {
+      "lat": 22.337169,
+      "lng": 73.150464
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "areaHectares": 9,
+      "established": 1950
+    },
+    "baselineMetrics": {
+      "visitorsToday": 2815,
+      "cleanlinessScore": 52,
+      "securityPatrolsActive": 2,
+      "facilitiesOperationalPercent": 70
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-01",
+    "name": "Public School 01",
+    "category": "school",
+    "location": {
+      "lat": 22.302449,
+      "lng": 73.22030199999999
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "totalStudents": 962,
+      "totalTeachers": 33,
+      "established": 1989
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 2,
+      "attendanceRatePercent": 81
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-02",
+    "name": "Public School 02",
+    "category": "school",
+    "location": {
+      "lat": 22.342174999999997,
+      "lng": 73.20981800000001
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalStudents": 384,
+      "totalTeachers": 25,
+      "established": 1988
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 6,
+      "attendanceRatePercent": 85
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-03",
+    "name": "Public School 03",
+    "category": "school",
+    "location": {
+      "lat": 22.324742,
+      "lng": 73.217377
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 617,
+      "totalTeachers": 61,
+      "established": 1970
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 4,
+      "attendanceRatePercent": 88
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-04",
+    "name": "Public School 04",
+    "category": "school",
+    "location": {
+      "lat": 22.345778,
+      "lng": 73.207599
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "totalStudents": 736,
+      "totalTeachers": 51,
+      "established": 2009
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 12,
+      "attendanceRatePercent": 95
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-05",
+    "name": "Public School 05",
+    "category": "school",
+    "location": {
+      "lat": 22.346142,
+      "lng": 73.218223
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "totalStudents": 1107,
+      "totalTeachers": 47,
+      "established": 2009
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 8,
+      "attendanceRatePercent": 87
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-06",
+    "name": "Public School 06",
+    "category": "school",
+    "location": {
+      "lat": 22.334129,
+      "lng": 73.215733
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 1189,
+      "totalTeachers": 77,
+      "established": 1993
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 4,
+      "attendanceRatePercent": 94
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-07",
+    "name": "Public School 07",
+    "category": "school",
+    "location": {
+      "lat": 22.298365999999998,
+      "lng": 73.202855
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 983,
+      "totalTeachers": 42,
+      "established": 1976
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 6,
+      "attendanceRatePercent": 76
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-08",
+    "name": "Public School 08",
+    "category": "school",
+    "location": {
+      "lat": 22.309562000000003,
+      "lng": 73.19258199999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 544,
+      "totalTeachers": 72,
+      "established": 1972
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 10,
+      "attendanceRatePercent": 75
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-09",
+    "name": "Public School 09",
+    "category": "school",
+    "location": {
+      "lat": 22.339759,
+      "lng": 73.20141500000001
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 1394,
+      "totalTeachers": 52,
+      "established": 1969
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 8,
+      "attendanceRatePercent": 80
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-10",
+    "name": "Public School 10",
+    "category": "school",
+    "location": {
+      "lat": 22.310184,
+      "lng": 73.150647
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 1242,
+      "totalTeachers": 59,
+      "established": 1988
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 11,
+      "attendanceRatePercent": 85
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-11",
+    "name": "Public School 11",
+    "category": "school",
+    "location": {
+      "lat": 22.307788,
+      "lng": 73.222053
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "totalStudents": 562,
+      "totalTeachers": 79,
+      "established": 1986
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 11,
+      "attendanceRatePercent": 83
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-12",
+    "name": "Public School 12",
+    "category": "school",
+    "location": {
+      "lat": 22.347904999999997,
+      "lng": 73.17630700000001
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalStudents": 729,
+      "totalTeachers": 80,
+      "established": 1980
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 8,
+      "attendanceRatePercent": 90
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-13",
+    "name": "Public School 13",
+    "category": "school",
+    "location": {
+      "lat": 22.350171000000003,
+      "lng": 73.21945
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 694,
+      "totalTeachers": 52,
+      "established": 1982
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 2,
+      "attendanceRatePercent": 80
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-14",
+    "name": "Public School 14",
+    "category": "school",
+    "location": {
+      "lat": 22.295755,
+      "lng": 73.17394999999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 776,
+      "totalTeachers": 52,
+      "established": 2005
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 9,
+      "attendanceRatePercent": 84
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "school-15",
+    "name": "Public School 15",
+    "category": "school",
+    "location": {
+      "lat": 22.273807,
+      "lng": 73.16289599999999
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "totalStudents": 553,
+      "totalTeachers": 16,
+      "established": 1966
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "teachersPresent": null,
+      "busesActive": 11,
+      "attendanceRatePercent": 96
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-01",
+    "name": "City College 01",
+    "category": "college",
+    "location": {
+      "lat": 22.315891999999998,
+      "lng": 73.171697
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalStudents": 717,
+      "totalFaculty": 111,
+      "established": 1987
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 3,
+      "wifiUptimePercent": 91
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-02",
+    "name": "City College 02",
+    "category": "college",
+    "location": {
+      "lat": 22.329656999999997,
+      "lng": 73.155237
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 2204,
+      "totalFaculty": 99,
+      "established": 1998
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 1,
+      "wifiUptimePercent": 92
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-03",
+    "name": "City College 03",
+    "category": "college",
+    "location": {
+      "lat": 22.294191,
+      "lng": 73.161832
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 2103,
+      "totalFaculty": 176,
+      "established": 1963
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 5,
+      "wifiUptimePercent": 92
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-04",
+    "name": "City College 04",
+    "category": "college",
+    "location": {
+      "lat": 22.315439,
+      "lng": 73.191375
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 1796,
+      "totalFaculty": 71,
+      "established": 1979
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 5,
+      "wifiUptimePercent": 96
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-05",
+    "name": "City College 05",
+    "category": "college",
+    "location": {
+      "lat": 22.28904,
+      "lng": 73.220501
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 1721,
+      "totalFaculty": 134,
+      "established": 1963
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 5,
+      "wifiUptimePercent": 96
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-06",
+    "name": "City College 06",
+    "category": "college",
+    "location": {
+      "lat": 22.310717999999998,
+      "lng": 73.221284
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "totalStudents": 1953,
+      "totalFaculty": 97,
+      "established": 1973
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 3,
+      "wifiUptimePercent": 92
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-07",
+    "name": "City College 07",
+    "category": "college",
+    "location": {
+      "lat": 22.347599,
+      "lng": 73.157636
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "totalStudents": 1397,
+      "totalFaculty": 192,
+      "established": 1994
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 0,
+      "wifiUptimePercent": 98
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-08",
+    "name": "City College 08",
+    "category": "college",
+    "location": {
+      "lat": 22.331078,
+      "lng": 73.202907
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 2405,
+      "totalFaculty": 46,
+      "established": 1966
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 5,
+      "wifiUptimePercent": 94
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-09",
+    "name": "City College 09",
+    "category": "college",
+    "location": {
+      "lat": 22.314029,
+      "lng": 73.222601
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalStudents": 2464,
+      "totalFaculty": 187,
+      "established": 1955
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 2,
+      "wifiUptimePercent": 98
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-10",
+    "name": "City College 10",
+    "category": "college",
+    "location": {
+      "lat": 22.299091,
+      "lng": 73.169932
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "totalStudents": 2029,
+      "totalFaculty": 63,
+      "established": 2000
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 2,
+      "wifiUptimePercent": 99
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-11",
+    "name": "City College 11",
+    "category": "college",
+    "location": {
+      "lat": 22.330935999999998,
+      "lng": 73.187061
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 1912,
+      "totalFaculty": 158,
+      "established": 1970
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 3,
+      "wifiUptimePercent": 94
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-12",
+    "name": "City College 12",
+    "category": "college",
+    "location": {
+      "lat": 22.309193999999998,
+      "lng": 73.19487000000001
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 3519,
+      "totalFaculty": 126,
+      "established": 1970
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 1,
+      "wifiUptimePercent": 98
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-13",
+    "name": "City College 13",
+    "category": "college",
+    "location": {
+      "lat": 22.32563,
+      "lng": 73.172583
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalStudents": 1116,
+      "totalFaculty": 67,
+      "established": 1984
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 1,
+      "wifiUptimePercent": 92
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-14",
+    "name": "City College 14",
+    "category": "college",
+    "location": {
+      "lat": 22.311339,
+      "lng": 73.154128
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "totalStudents": 2900,
+      "totalFaculty": 134,
+      "established": 1968
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 2,
+      "wifiUptimePercent": 92
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "college-15",
+    "name": "City College 15",
+    "category": "college",
+    "location": {
+      "lat": 22.322229,
+      "lng": 73.14724899999999
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "totalStudents": 2157,
+      "totalFaculty": 125,
+      "established": 1967
+    },
+    "baselineMetrics": {
+      "studentsPresent": null,
+      "facultyPresent": null,
+      "eventsToday": 1,
+      "wifiUptimePercent": 99
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-01",
+    "name": "Riverfront Zone 01",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.316091,
+      "lng": 73.158311
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "lengthKm": 8,
+      "riverName": "Local Canal"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 4.9,
+      "waterQualityIndex": 78,
+      "boatsActive": 0,
+      "floodRiskLevel": "Low"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-02",
+    "name": "Riverfront Zone 02",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.279048,
+      "lng": 73.17073300000001
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "lengthKm": 8,
+      "riverName": "Mahi"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 4.3,
+      "waterQualityIndex": 46,
+      "boatsActive": 5,
+      "floodRiskLevel": "High"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-03",
+    "name": "Riverfront Zone 03",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.330623000000003,
+      "lng": 73.20299800000001
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "lengthKm": 6,
+      "riverName": "Sabarmati"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 3.5,
+      "waterQualityIndex": 80,
+      "boatsActive": 4,
+      "floodRiskLevel": "Low"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-04",
+    "name": "Riverfront Zone 04",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.278991,
+      "lng": 73.21476299999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "lengthKm": 5,
+      "riverName": "Mahi"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 4.6,
+      "waterQualityIndex": 51,
+      "boatsActive": 2,
+      "floodRiskLevel": "Low"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-05",
+    "name": "Riverfront Zone 05",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.282529,
+      "lng": 73.19068999999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "lengthKm": 7,
+      "riverName": "Sabarmati"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 2.7,
+      "waterQualityIndex": 71,
+      "boatsActive": 2,
+      "floodRiskLevel": "Low"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-06",
+    "name": "Riverfront Zone 06",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.336019999999998,
+      "lng": 73.16637300000001
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "lengthKm": 2,
+      "riverName": "Sabarmati"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 3,
+      "waterQualityIndex": 57,
+      "boatsActive": 3,
+      "floodRiskLevel": "High"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-07",
+    "name": "Riverfront Zone 07",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.339237999999998,
+      "lng": 73.215622
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "lengthKm": 4,
+      "riverName": "Vishwamitri"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 2.3,
+      "waterQualityIndex": 45,
+      "boatsActive": 2,
+      "floodRiskLevel": "Moderate"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-08",
+    "name": "Riverfront Zone 08",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.340786,
+      "lng": 73.17038099999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "lengthKm": 9,
+      "riverName": "Local Canal"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 3.1,
+      "waterQualityIndex": 78,
+      "boatsActive": 2,
+      "floodRiskLevel": "Low"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-09",
+    "name": "Riverfront Zone 09",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.295296,
+      "lng": 73.196837
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "lengthKm": 5,
+      "riverName": "Sabarmati"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 1.3,
+      "waterQualityIndex": 56,
+      "boatsActive": 3,
+      "floodRiskLevel": "Moderate"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-10",
+    "name": "Riverfront Zone 10",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.326083,
+      "lng": 73.213886
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "lengthKm": 1,
+      "riverName": "Vishwamitri"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 3.3,
+      "waterQualityIndex": 53,
+      "boatsActive": 4,
+      "floodRiskLevel": "High"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-11",
+    "name": "Riverfront Zone 11",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.324175,
+      "lng": 73.197007
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "lengthKm": 8,
+      "riverName": "Mahi"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 2.5,
+      "waterQualityIndex": 44,
+      "boatsActive": 2,
+      "floodRiskLevel": "High"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-12",
+    "name": "Riverfront Zone 12",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.348488,
+      "lng": 73.22228700000001
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "lengthKm": 9,
+      "riverName": "Mahi"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 1.2,
+      "waterQualityIndex": 75,
+      "boatsActive": 6,
+      "floodRiskLevel": "Moderate"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-13",
+    "name": "Riverfront Zone 13",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.335544000000002,
+      "lng": 73.17453
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "lengthKm": 4,
+      "riverName": "Sabarmati"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 1,
+      "waterQualityIndex": 62,
+      "boatsActive": 3,
+      "floodRiskLevel": "Moderate"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-14",
+    "name": "Riverfront Zone 14",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.351036,
+      "lng": 73.20147
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "lengthKm": 8,
+      "riverName": "Mahi"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 1.9,
+      "waterQualityIndex": 72,
+      "boatsActive": 0,
+      "floodRiskLevel": "Low"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "riverfront-15",
+    "name": "Riverfront Zone 15",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.309041,
+      "lng": 73.155969
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "lengthKm": 6,
+      "riverName": "Mahi"
+    },
+    "baselineMetrics": {
+      "waterLevelMeters": 2.9,
+      "waterQualityIndex": 76,
+      "boatsActive": 5,
+      "floodRiskLevel": "Low"
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-01",
+    "name": "Bus Terminal 01",
+    "category": "bus",
+    "location": {
+      "lat": 22.311446999999998,
+      "lng": 73.19093099999999
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "platforms": 4,
+      "established": 1975
+    },
+    "baselineMetrics": {
+      "busesActive": 30,
+      "passengersToday": 11344,
+      "delayedBuses": 8,
+      "avgWaitTimeMin": 23
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-02",
+    "name": "Bus Terminal 02",
+    "category": "bus",
+    "location": {
+      "lat": 22.277988999999998,
+      "lng": 73.145463
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "platforms": 8,
+      "established": 2015
+    },
+    "baselineMetrics": {
+      "busesActive": 18,
+      "passengersToday": 1912,
+      "delayedBuses": 3,
+      "avgWaitTimeMin": 17
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-03",
+    "name": "Bus Terminal 03",
+    "category": "bus",
+    "location": {
+      "lat": 22.26933,
+      "lng": 73.21023100000001
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 20,
+      "established": 2006
+    },
+    "baselineMetrics": {
+      "busesActive": 26,
+      "passengersToday": 6808,
+      "delayedBuses": 8,
+      "avgWaitTimeMin": 18
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-04",
+    "name": "Bus Terminal 04",
+    "category": "bus",
+    "location": {
+      "lat": 22.305716,
+      "lng": 73.172918
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "platforms": 7,
+      "established": 1989
+    },
+    "baselineMetrics": {
+      "busesActive": 28,
+      "passengersToday": 13975,
+      "delayedBuses": 2,
+      "avgWaitTimeMin": 22
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-05",
+    "name": "Bus Terminal 05",
+    "category": "bus",
+    "location": {
+      "lat": 22.328221,
+      "lng": 73.19541199999999
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "platforms": 13,
+      "established": 1993
+    },
+    "baselineMetrics": {
+      "busesActive": 19,
+      "passengersToday": 680,
+      "delayedBuses": 6,
+      "avgWaitTimeMin": 12
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-06",
+    "name": "Bus Terminal 06",
+    "category": "bus",
+    "location": {
+      "lat": 22.332357,
+      "lng": 73.22213
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "platforms": 18,
+      "established": 1999
+    },
+    "baselineMetrics": {
+      "busesActive": 11,
+      "passengersToday": 569,
+      "delayedBuses": 2,
+      "avgWaitTimeMin": 16
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-07",
+    "name": "Bus Terminal 07",
+    "category": "bus",
+    "location": {
+      "lat": 22.273944,
+      "lng": 73.16141999999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 16,
+      "established": 1985
+    },
+    "baselineMetrics": {
+      "busesActive": 27,
+      "passengersToday": 11086,
+      "delayedBuses": 5,
+      "avgWaitTimeMin": 21
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-08",
+    "name": "Bus Terminal 08",
+    "category": "bus",
+    "location": {
+      "lat": 22.300351000000003,
+      "lng": 73.177358
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "platforms": 16,
+      "established": 1998
+    },
+    "baselineMetrics": {
+      "busesActive": 40,
+      "passengersToday": 11253,
+      "delayedBuses": 4,
+      "avgWaitTimeMin": 22
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-09",
+    "name": "Bus Terminal 09",
+    "category": "bus",
+    "location": {
+      "lat": 22.327571000000002,
+      "lng": 73.183648
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 19,
+      "established": 1988
+    },
+    "baselineMetrics": {
+      "busesActive": 28,
+      "passengersToday": 1608,
+      "delayedBuses": 6,
+      "avgWaitTimeMin": 21
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-10",
+    "name": "Bus Terminal 10",
+    "category": "bus",
+    "location": {
+      "lat": 22.344485,
+      "lng": 73.223951
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "platforms": 12,
+      "established": 2015
+    },
+    "baselineMetrics": {
+      "busesActive": 40,
+      "passengersToday": 7534,
+      "delayedBuses": 3,
+      "avgWaitTimeMin": 21
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-11",
+    "name": "Bus Terminal 11",
+    "category": "bus",
+    "location": {
+      "lat": 22.339064999999998,
+      "lng": 73.171523
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 17,
+      "established": 1995
+    },
+    "baselineMetrics": {
+      "busesActive": 35,
+      "passengersToday": 6982,
+      "delayedBuses": 1,
+      "avgWaitTimeMin": 23
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-12",
+    "name": "Bus Terminal 12",
+    "category": "bus",
+    "location": {
+      "lat": 22.331332,
+      "lng": 73.192356
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 10,
+      "established": 1993
+    },
+    "baselineMetrics": {
+      "busesActive": 24,
+      "passengersToday": 9553,
+      "delayedBuses": 8,
+      "avgWaitTimeMin": 20
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-13",
+    "name": "Bus Terminal 13",
+    "category": "bus",
+    "location": {
+      "lat": 22.306984,
+      "lng": 73.152505
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 18,
+      "established": 2011
+    },
+    "baselineMetrics": {
+      "busesActive": 16,
+      "passengersToday": 10703,
+      "delayedBuses": 2,
+      "avgWaitTimeMin": 25
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-14",
+    "name": "Bus Terminal 14",
+    "category": "bus",
+    "location": {
+      "lat": 22.348041000000002,
+      "lng": 73.162902
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "platforms": 12,
+      "established": 1973
+    },
+    "baselineMetrics": {
+      "busesActive": 17,
+      "passengersToday": 13664,
+      "delayedBuses": 1,
+      "avgWaitTimeMin": 15
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "bus-15",
+    "name": "Bus Terminal 15",
+    "category": "bus",
+    "location": {
+      "lat": 22.27719,
+      "lng": 73.20323499999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 4,
+      "established": 1989
+    },
+    "baselineMetrics": {
+      "busesActive": 18,
+      "passengersToday": 679,
+      "delayedBuses": 0,
+      "avgWaitTimeMin": 23
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-01",
+    "name": "Railway Station 01",
+    "category": "railway",
+    "location": {
+      "lat": 22.291779,
+      "lng": 73.144961
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "platforms": 7,
+      "established": 1912
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 66,
+      "trainsDelayed": 0,
+      "passengersToday": 19404,
+      "platformsOccupiedPercent": 90
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-02",
+    "name": "Railway Station 02",
+    "category": "railway",
+    "location": {
+      "lat": 22.301895,
+      "lng": 73.16592
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 12,
+      "established": 1988
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 63,
+      "trainsDelayed": 9,
+      "passengersToday": 17486,
+      "platformsOccupiedPercent": 37
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-03",
+    "name": "Railway Station 03",
+    "category": "railway",
+    "location": {
+      "lat": 22.273601000000003,
+      "lng": 73.208885
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 7,
+      "established": 1926
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 82,
+      "trainsDelayed": 3,
+      "passengersToday": 38755,
+      "platformsOccupiedPercent": 85
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-04",
+    "name": "Railway Station 04",
+    "category": "railway",
+    "location": {
+      "lat": 22.298113,
+      "lng": 73.143276
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "platforms": 4,
+      "established": 1941
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 91,
+      "trainsDelayed": 10,
+      "passengersToday": 17206,
+      "platformsOccupiedPercent": 82
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-05",
+    "name": "Railway Station 05",
+    "category": "railway",
+    "location": {
+      "lat": 22.346782,
+      "lng": 73.1429
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "platforms": 10,
+      "established": 1926
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 87,
+      "trainsDelayed": 8,
+      "passengersToday": 38276,
+      "platformsOccupiedPercent": 79
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-06",
+    "name": "Railway Station 06",
+    "category": "railway",
+    "location": {
+      "lat": 22.316782,
+      "lng": 73.155073
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "platforms": 7,
+      "established": 1913
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 139,
+      "trainsDelayed": 5,
+      "passengersToday": 1652,
+      "platformsOccupiedPercent": 48
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-07",
+    "name": "Railway Station 07",
+    "category": "railway",
+    "location": {
+      "lat": 22.314985,
+      "lng": 73.205567
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "platforms": 8,
+      "established": 1951
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 122,
+      "trainsDelayed": 4,
+      "passengersToday": 39952,
+      "platformsOccupiedPercent": 76
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-08",
+    "name": "Railway Station 08",
+    "category": "railway",
+    "location": {
+      "lat": 22.323899,
+      "lng": 73.19943199999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 12,
+      "established": 1944
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 77,
+      "trainsDelayed": 6,
+      "passengersToday": 31199,
+      "platformsOccupiedPercent": 60
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-09",
+    "name": "Railway Station 09",
+    "category": "railway",
+    "location": {
+      "lat": 22.287551,
+      "lng": 73.221652
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "platforms": 6,
+      "established": 1974
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 142,
+      "trainsDelayed": 9,
+      "passengersToday": 14306,
+      "platformsOccupiedPercent": 75
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-10",
+    "name": "Railway Station 10",
+    "category": "railway",
+    "location": {
+      "lat": 22.294722,
+      "lng": 73.217518
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 12,
+      "established": 1900
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 136,
+      "trainsDelayed": 5,
+      "passengersToday": 3320,
+      "platformsOccupiedPercent": 66
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-11",
+    "name": "Railway Station 11",
+    "category": "railway",
+    "location": {
+      "lat": 22.349474999999998,
+      "lng": 73.163629
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "platforms": 8,
+      "established": 1974
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 43,
+      "trainsDelayed": 10,
+      "passengersToday": 14581,
+      "platformsOccupiedPercent": 33
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-12",
+    "name": "Railway Station 12",
+    "category": "railway",
+    "location": {
+      "lat": 22.342211,
+      "lng": 73.17796
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 3,
+      "established": 1958
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 35,
+      "trainsDelayed": 0,
+      "passengersToday": 8039,
+      "platformsOccupiedPercent": 51
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-13",
+    "name": "Railway Station 13",
+    "category": "railway",
+    "location": {
+      "lat": 22.338069,
+      "lng": 73.179185
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "platforms": 11,
+      "established": 1937
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 116,
+      "trainsDelayed": 7,
+      "passengersToday": 26419,
+      "platformsOccupiedPercent": 55
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-14",
+    "name": "Railway Station 14",
+    "category": "railway",
+    "location": {
+      "lat": 22.295662,
+      "lng": 73.168825
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 5,
+      "established": 1979
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 64,
+      "trainsDelayed": 1,
+      "passengersToday": 31984,
+      "platformsOccupiedPercent": 79
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "railway-15",
+    "name": "Railway Station 15",
+    "category": "railway",
+    "location": {
+      "lat": 22.308341,
+      "lng": 73.197153
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "platforms": 3,
+      "established": 1944
+    },
+    "baselineMetrics": {
+      "trainsScheduledToday": 96,
+      "trainsDelayed": 3,
+      "passengersToday": 2348,
+      "platformsOccupiedPercent": 74
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-01",
+    "name": "Industrial Area 01",
+    "category": "industrial",
+    "location": {
+      "lat": 22.29647,
+      "lng": 73.155198
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "areaHectares": 39,
+      "factoriesCount": 15
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 120,
+      "emissionLevelPpm": 305,
+      "workersPresent": 520,
+      "safetyIncidentsThisMonth": 4
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-02",
+    "name": "Industrial Area 02",
+    "category": "industrial",
+    "location": {
+      "lat": 22.291566,
+      "lng": 73.16577500000001
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "areaHectares": 22,
+      "factoriesCount": 29
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 26,
+      "emissionLevelPpm": 89,
+      "workersPresent": 3077,
+      "safetyIncidentsThisMonth": 4
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-03",
+    "name": "Industrial Area 03",
+    "category": "industrial",
+    "location": {
+      "lat": 22.313122,
+      "lng": 73.204585
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "areaHectares": 11,
+      "factoriesCount": 5
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 94,
+      "emissionLevelPpm": 362,
+      "workersPresent": 1131,
+      "safetyIncidentsThisMonth": 1
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-04",
+    "name": "Industrial Area 04",
+    "category": "industrial",
+    "location": {
+      "lat": 22.289764,
+      "lng": 73.218396
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "areaHectares": 28,
+      "factoriesCount": 17
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 116,
+      "emissionLevelPpm": 58,
+      "workersPresent": 1561,
+      "safetyIncidentsThisMonth": 1
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-05",
+    "name": "Industrial Area 05",
+    "category": "industrial",
+    "location": {
+      "lat": 22.312259,
+      "lng": 73.185081
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "areaHectares": 21,
+      "factoriesCount": 21
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 200,
+      "emissionLevelPpm": 274,
+      "workersPresent": 2761,
+      "safetyIncidentsThisMonth": 5
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-06",
+    "name": "Industrial Area 06",
+    "category": "industrial",
+    "location": {
+      "lat": 22.333095,
+      "lng": 73.17204100000001
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "areaHectares": 31,
+      "factoriesCount": 14
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 61,
+      "emissionLevelPpm": 118,
+      "workersPresent": 555,
+      "safetyIncidentsThisMonth": 4
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-07",
+    "name": "Industrial Area 07",
+    "category": "industrial",
+    "location": {
+      "lat": 22.292932,
+      "lng": 73.192634
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "areaHectares": 40,
+      "factoriesCount": 46
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 198,
+      "emissionLevelPpm": 53,
+      "workersPresent": 1148,
+      "safetyIncidentsThisMonth": 3
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-08",
+    "name": "Industrial Area 08",
+    "category": "industrial",
+    "location": {
+      "lat": 22.309063000000002,
+      "lng": 73.22094399999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "areaHectares": 22,
+      "factoriesCount": 10
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 21,
+      "emissionLevelPpm": 29,
+      "workersPresent": 445,
+      "safetyIncidentsThisMonth": 5
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-09",
+    "name": "Industrial Area 09",
+    "category": "industrial",
+    "location": {
+      "lat": 22.321224,
+      "lng": 73.164934
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "areaHectares": 50,
+      "factoriesCount": 9
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 175,
+      "emissionLevelPpm": 382,
+      "workersPresent": 4508,
+      "safetyIncidentsThisMonth": 5
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-10",
+    "name": "Industrial Area 10",
+    "category": "industrial",
+    "location": {
+      "lat": 22.333267,
+      "lng": 73.194505
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "areaHectares": 15,
+      "factoriesCount": 38
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 34,
+      "emissionLevelPpm": 342,
+      "workersPresent": 4336,
+      "safetyIncidentsThisMonth": 5
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-11",
+    "name": "Industrial Area 11",
+    "category": "industrial",
+    "location": {
+      "lat": 22.293291,
+      "lng": 73.179403
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "areaHectares": 42,
+      "factoriesCount": 34
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 101,
+      "emissionLevelPpm": 354,
+      "workersPresent": 2115,
+      "safetyIncidentsThisMonth": 4
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-12",
+    "name": "Industrial Area 12",
+    "category": "industrial",
+    "location": {
+      "lat": 22.311753,
+      "lng": 73.192645
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "areaHectares": 49,
+      "factoriesCount": 51
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 192,
+      "emissionLevelPpm": 242,
+      "workersPresent": 4587,
+      "safetyIncidentsThisMonth": 2
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-13",
+    "name": "Industrial Area 13",
+    "category": "industrial",
+    "location": {
+      "lat": 22.343776000000002,
+      "lng": 73.170601
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "areaHectares": 20,
+      "factoriesCount": 17
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 34,
+      "emissionLevelPpm": 119,
+      "workersPresent": 507,
+      "safetyIncidentsThisMonth": 0
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-14",
+    "name": "Industrial Area 14",
+    "category": "industrial",
+    "location": {
+      "lat": 22.320574,
+      "lng": 73.211783
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "areaHectares": 47,
+      "factoriesCount": 59
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 109,
+      "emissionLevelPpm": 287,
+      "workersPresent": 1513,
+      "safetyIncidentsThisMonth": 2
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "industrial-15",
+    "name": "Industrial Area 15",
+    "category": "industrial",
+    "location": {
+      "lat": 22.282695,
+      "lng": 73.189472
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "areaHectares": 44,
+      "factoriesCount": 19
+    },
+    "baselineMetrics": {
+      "powerConsumptionMW": 108,
+      "emissionLevelPpm": 204,
+      "workersPresent": 567,
+      "safetyIncidentsThisMonth": 3
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "weather-01",
+    "name": "Weather Station 01",
+    "category": "weather",
+    "location": {
+      "lat": 22.274737,
+      "lng": 73.17797499999999
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 2009,
+      "elevationMeters": 64
+    },
+    "baselineMetrics": {
+      "temperatureC": 18,
+      "humidityPercent": 94,
+      "windSpeedKmh": 17,
+      "rainfallMm": 1,
+      "airQualityIndex": 116
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "weather-02",
+    "name": "Weather Station 02",
+    "category": "weather",
+    "location": {
+      "lat": 22.302307,
+      "lng": 73.15045400000001
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 2004,
+      "elevationMeters": 111
+    },
+    "baselineMetrics": {
+      "temperatureC": 27,
+      "humidityPercent": 57,
+      "windSpeedKmh": 21,
+      "rainfallMm": 46,
+      "airQualityIndex": 73
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "weather-03",
+    "name": "Weather Station 03",
+    "category": "weather",
+    "location": {
+      "lat": 22.341178000000003,
+      "lng": 73.190768
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "established": 1997,
+      "elevationMeters": 112
+    },
+    "baselineMetrics": {
+      "temperatureC": 42,
+      "humidityPercent": 87,
+      "windSpeedKmh": 57,
+      "rainfallMm": 4,
+      "airQualityIndex": 294
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "weather-04",
+    "name": "Weather Station 04",
+    "category": "weather",
+    "location": {
+      "lat": 22.280424,
+      "lng": 73.222352
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "established": 2013,
+      "elevationMeters": 134
+    },
+    "baselineMetrics": {
+      "temperatureC": 29,
+      "humidityPercent": 41,
+      "windSpeedKmh": 32,
+      "rainfallMm": 19,
+      "airQualityIndex": 99
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "weather-05",
+    "name": "Weather Station 05",
+    "category": "weather",
+    "location": {
+      "lat": 22.308523,
+      "lng": 73.18879799999999
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "established": 2002,
+      "elevationMeters": 82
+    },
+    "baselineMetrics": {
+      "temperatureC": 26,
+      "humidityPercent": 68,
+      "windSpeedKmh": 4,
+      "rainfallMm": 1,
+      "airQualityIndex": 240
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "weather-06",
+    "name": "Weather Station 06",
+    "category": "weather",
+    "location": {
+      "lat": 22.299079,
+      "lng": 73.153498
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1984,
+      "elevationMeters": 39
+    },
+    "baselineMetrics": {
+      "temperatureC": 29,
+      "humidityPercent": 20,
+      "windSpeedKmh": 2,
+      "rainfallMm": 17,
+      "airQualityIndex": 134
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "weather-07",
+    "name": "Weather Station 07",
+    "category": "weather",
+    "location": {
+      "lat": 22.330081999999997,
+      "lng": 73.169949
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "established": 2015,
+      "elevationMeters": 154
+    },
+    "baselineMetrics": {
+      "temperatureC": 22,
+      "humidityPercent": 91,
+      "windSpeedKmh": 17,
+      "rainfallMm": 2,
+      "airQualityIndex": 191
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "weather-08",
+    "name": "Weather Station 08",
+    "category": "weather",
+    "location": {
+      "lat": 22.328269000000002,
+      "lng": 73.21923899999999
+    },
+    "status": "Warning",
+    "staticInfo": {
+      "established": 2015,
+      "elevationMeters": 186
+    },
+    "baselineMetrics": {
+      "temperatureC": 24,
+      "humidityPercent": 48,
+      "windSpeedKmh": 8,
+      "rainfallMm": 29,
+      "airQualityIndex": 167
+    },
+    "lastUpdated": "2026-08-03T08:48:26.671Z"
+  },
+  {
+    "buildingId": "weather-09",
+    "name": "Weather Station 09",
+    "category": "weather",
+    "location": {
+      "lat": 22.330891,
+      "lng": 73.205662
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "established": 2003,
+      "elevationMeters": 38
+    },
+    "baselineMetrics": {
+      "temperatureC": 25,
+      "humidityPercent": 37,
+      "windSpeedKmh": 50,
+      "rainfallMm": 3,
+      "airQualityIndex": 182
+    },
+    "lastUpdated": "2026-08-03T08:48:26.672Z"
+  },
+  {
+    "buildingId": "weather-10",
+    "name": "Weather Station 10",
+    "category": "weather",
+    "location": {
+      "lat": 22.322351,
+      "lng": 73.222419
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 2008,
+      "elevationMeters": 142
+    },
+    "baselineMetrics": {
+      "temperatureC": 19,
+      "humidityPercent": 61,
+      "windSpeedKmh": 24,
+      "rainfallMm": 20,
+      "airQualityIndex": 267
+    },
+    "lastUpdated": "2026-08-03T08:48:26.672Z"
+  },
+  {
+    "buildingId": "weather-11",
+    "name": "Weather Station 11",
+    "category": "weather",
+    "location": {
+      "lat": 22.285204999999998,
+      "lng": 73.190249
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1982,
+      "elevationMeters": 14
+    },
+    "baselineMetrics": {
+      "temperatureC": 38,
+      "humidityPercent": 48,
+      "windSpeedKmh": 21,
+      "rainfallMm": 9,
+      "airQualityIndex": 152
+    },
+    "lastUpdated": "2026-08-03T08:48:26.672Z"
+  },
+  {
+    "buildingId": "weather-12",
+    "name": "Weather Station 12",
+    "category": "weather",
+    "location": {
+      "lat": 22.287139,
+      "lng": 73.219155
+    },
+    "status": "Maintenance",
+    "staticInfo": {
+      "established": 2015,
+      "elevationMeters": 197
+    },
+    "baselineMetrics": {
+      "temperatureC": 18,
+      "humidityPercent": 24,
+      "windSpeedKmh": 44,
+      "rainfallMm": 14,
+      "airQualityIndex": 171
+    },
+    "lastUpdated": "2026-08-03T08:48:26.672Z"
+  },
+  {
+    "buildingId": "weather-13",
+    "name": "Weather Station 13",
+    "category": "weather",
+    "location": {
+      "lat": 22.33829,
+      "lng": 73.179717
+    },
+    "status": "Critical",
+    "staticInfo": {
+      "established": 2000,
+      "elevationMeters": 210
+    },
+    "baselineMetrics": {
+      "temperatureC": 31,
+      "humidityPercent": 46,
+      "windSpeedKmh": 19,
+      "rainfallMm": 35,
+      "airQualityIndex": 128
+    },
+    "lastUpdated": "2026-08-03T08:48:26.672Z"
+  },
+  {
+    "buildingId": "weather-14",
+    "name": "Weather Station 14",
+    "category": "weather",
+    "location": {
+      "lat": 22.299387,
+      "lng": 73.165511
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1993,
+      "elevationMeters": 296
+    },
+    "baselineMetrics": {
+      "temperatureC": 30,
+      "humidityPercent": 90,
+      "windSpeedKmh": 10,
+      "rainfallMm": 48,
+      "airQualityIndex": 131
+    },
+    "lastUpdated": "2026-08-03T08:48:26.672Z"
+  },
+  {
+    "buildingId": "weather-15",
+    "name": "Weather Station 15",
+    "category": "weather",
+    "location": {
+      "lat": 22.335776,
+      "lng": 73.214371
+    },
+    "status": "Operational",
+    "staticInfo": {
+      "established": 1993,
+      "elevationMeters": 28
+    },
+    "baselineMetrics": {
+      "temperatureC": 34,
+      "humidityPercent": 86,
+      "windSpeedKmh": 4,
+      "rainfallMm": 44,
+      "airQualityIndex": 101
+    },
+    "lastUpdated": "2026-08-03T08:48:26.672Z"
+  }
+]

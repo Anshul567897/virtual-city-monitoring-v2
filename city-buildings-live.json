@@ -1,0 +1,4293 @@
+[
+  {
+    "buildingId": "hospital",
+    "name": "Hospital",
+    "category": "hospital",
+    "location": {
+      "lat": 22.362,
+      "lng": 73.165
+    },
+    "staticInfo": {
+      "totalBeds": 320,
+      "icuBeds": 30,
+      "established": 1988
+    },
+    "currentStatus": "Warning",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 214,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 93,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 85.32
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 208,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 90,
+          "emergencyCasesToday": 20,
+          "oxygenLevelPercent": 82.85
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 204,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 93,
+          "emergencyCasesToday": 20,
+          "oxygenLevelPercent": 79.9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.541Z",
+        "status": "Maintenance",
+        "attributes": {
+          "bedsOccupied": 209,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 93,
+          "emergencyCasesToday": 20,
+          "oxygenLevelPercent": 78.16
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 208,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 97,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 77.63
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.541Z",
+        "status": "Warning",
+        "attributes": {
+          "bedsOccupied": 206,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 100,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 74.79
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.541Z",
+        "status": "Maintenance",
+        "attributes": {
+          "bedsOccupied": 207,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 98,
+          "emergencyCasesToday": 22,
+          "oxygenLevelPercent": 73.88
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 205,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 96,
+          "emergencyCasesToday": 22,
+          "oxygenLevelPercent": 72.53
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 198,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 96,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 71.2
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 205,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 95,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 73.15
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.541Z",
+        "status": "Warning",
+        "attributes": {
+          "bedsOccupied": 207,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 94,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 73.61
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.541Z",
+        "status": "Maintenance",
+        "attributes": {
+          "bedsOccupied": 213,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 91,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 76.49
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 211,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 92,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 77.46
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 215,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 93,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 76.84
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 216,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 93,
+          "emergencyCasesToday": 20,
+          "oxygenLevelPercent": 75.93
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 210,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 96,
+          "emergencyCasesToday": 20,
+          "oxygenLevelPercent": 77.2
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 217,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 94,
+          "emergencyCasesToday": 19,
+          "oxygenLevelPercent": 74.98
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 215,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 92,
+          "emergencyCasesToday": 19,
+          "oxygenLevelPercent": 74.88
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.541Z",
+        "status": "Maintenance",
+        "attributes": {
+          "bedsOccupied": 207,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 95,
+          "emergencyCasesToday": 19,
+          "oxygenLevelPercent": 73.42
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.541Z",
+        "status": "Maintenance",
+        "attributes": {
+          "bedsOccupied": 203,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 97,
+          "emergencyCasesToday": 19,
+          "oxygenLevelPercent": 70.92
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.541Z",
+        "status": "Maintenance",
+        "attributes": {
+          "bedsOccupied": 203,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 99,
+          "emergencyCasesToday": 20,
+          "oxygenLevelPercent": 71.18
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 207,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 102,
+          "emergencyCasesToday": 20,
+          "oxygenLevelPercent": 73.58
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 212,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 103,
+          "emergencyCasesToday": 20,
+          "oxygenLevelPercent": 76.36
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.541Z",
+        "status": "Warning",
+        "attributes": {
+          "bedsOccupied": 208,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 105,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 74.82
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.541Z",
+        "status": "Critical",
+        "attributes": {
+          "bedsOccupied": 200,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 107,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 75.93
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 206,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 111,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 78.35
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.541Z",
+        "status": "Warning",
+        "attributes": {
+          "bedsOccupied": 214,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 109,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 79.79
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 218,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 106,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 76.85
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.541Z",
+        "status": "Operational",
+        "attributes": {
+          "bedsOccupied": 213,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 104,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 76.58
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.541Z",
+        "status": "Warning",
+        "attributes": {
+          "bedsOccupied": 221,
+          "icuAvailable": 12,
+          "ambulancesAvailable": 5,
+          "staffOnDuty": 106,
+          "emergencyCasesToday": 21,
+          "oxygenLevelPercent": 76.17
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "police",
+    "name": "Police Station",
+    "category": "police",
+    "location": {
+      "lat": 22.3618,
+      "lng": 73.178
+    },
+    "staticInfo": {
+      "jurisdictionAreaKm2": 8,
+      "established": 1995
+    },
+    "currentStatus": "Critical",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 35,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 29,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.562Z",
+        "status": "Critical",
+        "attributes": {
+          "officersOnDuty": 35,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 29,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 34,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 30,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.562Z",
+        "status": "Maintenance",
+        "attributes": {
+          "officersOnDuty": 35,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 34,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 33,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 32,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.562Z",
+        "status": "Critical",
+        "attributes": {
+          "officersOnDuty": 34,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 33,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 35,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 32,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.562Z",
+        "status": "Maintenance",
+        "attributes": {
+          "officersOnDuty": 34,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 34,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 30,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 35,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 30,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 35,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 30,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 36,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 30,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 37,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 36,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 30,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.562Z",
+        "status": "Critical",
+        "attributes": {
+          "officersOnDuty": 36,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 36,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.562Z",
+        "status": "Critical",
+        "attributes": {
+          "officersOnDuty": 37,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 37,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 30,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 36,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.562Z",
+        "status": "Warning",
+        "attributes": {
+          "officersOnDuty": 37,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 30,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 36,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 36,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 35,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 32,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.562Z",
+        "status": "Warning",
+        "attributes": {
+          "officersOnDuty": 36,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 32,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 36,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.562Z",
+        "status": "Maintenance",
+        "attributes": {
+          "officersOnDuty": 37,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 32,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.562Z",
+        "status": "Warning",
+        "attributes": {
+          "officersOnDuty": 37,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 32,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.562Z",
+        "status": "Operational",
+        "attributes": {
+          "officersOnDuty": 38,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 31,
+          "avgResponseTimeMin": 9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.562Z",
+        "status": "Critical",
+        "attributes": {
+          "officersOnDuty": 38,
+          "patrolCarsAvailable": 8,
+          "activeIncidents": 2,
+          "crimeRateIndex": 32,
+          "avgResponseTimeMin": 9
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "fire",
+    "name": "Fire Station",
+    "category": "fire",
+    "location": {
+      "lat": 22.3618,
+      "lng": 73.19
+    },
+    "staticInfo": {
+      "vehicleBays": 6,
+      "established": 1990
+    },
+    "currentStatus": "Warning",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.563Z",
+        "status": "Maintenance",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 21,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 85.12
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 21,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 87.56
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.563Z",
+        "status": "Maintenance",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 20,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 88.25
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 20,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 84.74
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 19,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 86.17
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 19,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 83.81
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 20,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 81.4
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 21,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 78.48
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.563Z",
+        "status": "Warning",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 20,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 79.07
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 19,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 79.34
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 18,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 78.63
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.563Z",
+        "status": "Maintenance",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 18,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 77.91
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 79.24
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.563Z",
+        "status": "Warning",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 80.81
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.563Z",
+        "status": "Critical",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 83.47
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 86.73
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 84.92
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 84.81
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.563Z",
+        "status": "Warning",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 85.51
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.563Z",
+        "status": "Maintenance",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 88.07
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 84.88
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 87.14
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 88.56
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.563Z",
+        "status": "Warning",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 88.33
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.563Z",
+        "status": "Maintenance",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 18,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 87.86
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.563Z",
+        "status": "Maintenance",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 17,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 91.22
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.563Z",
+        "status": "Maintenance",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 18,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 89.87
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.563Z",
+        "status": "Critical",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 18,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 88.2
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.563Z",
+        "status": "Critical",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 18,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 84.97
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.563Z",
+        "status": "Operational",
+        "attributes": {
+          "firetrucksAvailable": 4,
+          "firefightersOnDuty": 18,
+          "activeCalls": 1,
+          "avgResponseTimeMin": 7,
+          "waterReservePercent": 82.41
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "powerplant",
+    "name": "Power Plant",
+    "category": "powerplant",
+    "location": {
+      "lat": 22.3618,
+      "lng": 73.202
+    },
+    "staticInfo": {
+      "capacityMW": 850,
+      "fuelType": "Natural Gas"
+    },
+    "currentStatus": "Operational",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 643,
+          "loadPercent": 75.23,
+          "fuelReservePercent": 63.64,
+          "emissionLevelPpm": 150,
+          "gridFrequencyHz": 48.05
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 618,
+          "loadPercent": 74.52,
+          "fuelReservePercent": 65.56,
+          "emissionLevelPpm": 153,
+          "gridFrequencyHz": 47.39
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 628,
+          "loadPercent": 72.86,
+          "fuelReservePercent": 64.12,
+          "emissionLevelPpm": 151,
+          "gridFrequencyHz": 47.71
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 627,
+          "loadPercent": 70.88,
+          "fuelReservePercent": 66.43,
+          "emissionLevelPpm": 156,
+          "gridFrequencyHz": 47.32
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 612,
+          "loadPercent": 68.36,
+          "fuelReservePercent": 68.37,
+          "emissionLevelPpm": 151,
+          "gridFrequencyHz": 47.06
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.564Z",
+        "status": "Critical",
+        "attributes": {
+          "currentOutputMW": 611,
+          "loadPercent": 70.91,
+          "fuelReservePercent": 68.35,
+          "emissionLevelPpm": 154,
+          "gridFrequencyHz": 46.21
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 604,
+          "loadPercent": 68.62,
+          "fuelReservePercent": 70.2,
+          "emissionLevelPpm": 150,
+          "gridFrequencyHz": 47.63
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 589,
+          "loadPercent": 70.03,
+          "fuelReservePercent": 70.93,
+          "emissionLevelPpm": 153,
+          "gridFrequencyHz": 47.35
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 598,
+          "loadPercent": 68.37,
+          "fuelReservePercent": 71.69,
+          "emissionLevelPpm": 151,
+          "gridFrequencyHz": 46.46
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 610,
+          "loadPercent": 70.1,
+          "fuelReservePercent": 71.18,
+          "emissionLevelPpm": 150,
+          "gridFrequencyHz": 47.32
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 597,
+          "loadPercent": 67.53,
+          "fuelReservePercent": 71.39,
+          "emissionLevelPpm": 148,
+          "gridFrequencyHz": 47.8
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 597,
+          "loadPercent": 66.17,
+          "fuelReservePercent": 72.7,
+          "emissionLevelPpm": 146,
+          "gridFrequencyHz": 47.66
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 611,
+          "loadPercent": 67.69,
+          "fuelReservePercent": 74.05,
+          "emissionLevelPpm": 144,
+          "gridFrequencyHz": 49.48
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 593,
+          "loadPercent": 69.98,
+          "fuelReservePercent": 76.28,
+          "emissionLevelPpm": 147,
+          "gridFrequencyHz": 49.87
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.564Z",
+        "status": "Maintenance",
+        "attributes": {
+          "currentOutputMW": 592,
+          "loadPercent": 67.61,
+          "fuelReservePercent": 74.8,
+          "emissionLevelPpm": 151,
+          "gridFrequencyHz": 48.87
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 594,
+          "loadPercent": 68.78,
+          "fuelReservePercent": 71.92,
+          "emissionLevelPpm": 147,
+          "gridFrequencyHz": 50.3
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 576,
+          "loadPercent": 71.08,
+          "fuelReservePercent": 70.6,
+          "emissionLevelPpm": 150,
+          "gridFrequencyHz": 51.59
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 590,
+          "loadPercent": 72.9,
+          "fuelReservePercent": 67.78,
+          "emissionLevelPpm": 154,
+          "gridFrequencyHz": 51.15
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.564Z",
+        "status": "Maintenance",
+        "attributes": {
+          "currentOutputMW": 581,
+          "loadPercent": 74,
+          "fuelReservePercent": 68.56,
+          "emissionLevelPpm": 154,
+          "gridFrequencyHz": 50.85
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 603,
+          "loadPercent": 76.08,
+          "fuelReservePercent": 68.32,
+          "emissionLevelPpm": 149,
+          "gridFrequencyHz": 49.54
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 579,
+          "loadPercent": 78.66,
+          "fuelReservePercent": 68.28,
+          "emissionLevelPpm": 151,
+          "gridFrequencyHz": 47.56
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 574,
+          "loadPercent": 79.08,
+          "fuelReservePercent": 70.14,
+          "emissionLevelPpm": 150,
+          "gridFrequencyHz": 46.84
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 593,
+          "loadPercent": 76.56,
+          "fuelReservePercent": 69.27,
+          "emissionLevelPpm": 147,
+          "gridFrequencyHz": 47.49
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.564Z",
+        "status": "Maintenance",
+        "attributes": {
+          "currentOutputMW": 579,
+          "loadPercent": 74.09,
+          "fuelReservePercent": 69.88,
+          "emissionLevelPpm": 143,
+          "gridFrequencyHz": 49.37
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 591,
+          "loadPercent": 75.96,
+          "fuelReservePercent": 68.86,
+          "emissionLevelPpm": 138,
+          "gridFrequencyHz": 50.3
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 596,
+          "loadPercent": 75.16,
+          "fuelReservePercent": 70.97,
+          "emissionLevelPpm": 135,
+          "gridFrequencyHz": 50.97
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 584,
+          "loadPercent": 74.41,
+          "fuelReservePercent": 68.44,
+          "emissionLevelPpm": 140,
+          "gridFrequencyHz": 50.13
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 564,
+          "loadPercent": 74.28,
+          "fuelReservePercent": 69.57,
+          "emissionLevelPpm": 135,
+          "gridFrequencyHz": 49.42
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.564Z",
+        "status": "Operational",
+        "attributes": {
+          "currentOutputMW": 564,
+          "loadPercent": 74.29,
+          "fuelReservePercent": 70.64,
+          "emissionLevelPpm": 139,
+          "gridFrequencyHz": 48.11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.564Z",
+        "status": "Warning",
+        "attributes": {
+          "currentOutputMW": 585,
+          "loadPercent": 73.83,
+          "fuelReservePercent": 68.99,
+          "emissionLevelPpm": 138,
+          "gridFrequencyHz": 46.71
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "park",
+    "name": "Central Park",
+    "category": "park",
+    "location": {
+      "lat": 22.356,
+      "lng": 73.1815
+    },
+    "staticInfo": {
+      "areaHectares": 12,
+      "established": 1975
+    },
+    "currentStatus": "Critical",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 857,
+          "cleanlinessScore": 87,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 93.42
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 848,
+          "cleanlinessScore": 88,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 91.2
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 858,
+          "cleanlinessScore": 87,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 93.81
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.565Z",
+        "status": "Maintenance",
+        "attributes": {
+          "visitorsToday": 846,
+          "cleanlinessScore": 85,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 95.63
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.565Z",
+        "status": "Maintenance",
+        "attributes": {
+          "visitorsToday": 834,
+          "cleanlinessScore": 87,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 93.22
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 832,
+          "cleanlinessScore": 84,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 91.66
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 799,
+          "cleanlinessScore": 84,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 90.05
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.565Z",
+        "status": "Warning",
+        "attributes": {
+          "visitorsToday": 814,
+          "cleanlinessScore": 87,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 89.16
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.565Z",
+        "status": "Maintenance",
+        "attributes": {
+          "visitorsToday": 785,
+          "cleanlinessScore": 85,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 91.35
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.565Z",
+        "status": "Warning",
+        "attributes": {
+          "visitorsToday": 781,
+          "cleanlinessScore": 85,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 94.55
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.565Z",
+        "status": "Critical",
+        "attributes": {
+          "visitorsToday": 757,
+          "cleanlinessScore": 84,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 95.82
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.565Z",
+        "status": "Critical",
+        "attributes": {
+          "visitorsToday": 754,
+          "cleanlinessScore": 85,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 94.73
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.565Z",
+        "status": "Warning",
+        "attributes": {
+          "visitorsToday": 744,
+          "cleanlinessScore": 82,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 97.79
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.565Z",
+        "status": "Critical",
+        "attributes": {
+          "visitorsToday": 735,
+          "cleanlinessScore": 82,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 96.16
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 722,
+          "cleanlinessScore": 79,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 92.75
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 714,
+          "cleanlinessScore": 80,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 95.08
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 741,
+          "cleanlinessScore": 80,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 96.73
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 720,
+          "cleanlinessScore": 80,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 98.38
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 698,
+          "cleanlinessScore": 82,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 94.97
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.565Z",
+        "status": "Warning",
+        "attributes": {
+          "visitorsToday": 696,
+          "cleanlinessScore": 84,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 96.13
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.565Z",
+        "status": "Critical",
+        "attributes": {
+          "visitorsToday": 703,
+          "cleanlinessScore": 85,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 96.04
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.565Z",
+        "status": "Critical",
+        "attributes": {
+          "visitorsToday": 721,
+          "cleanlinessScore": 84,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 95.68
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 730,
+          "cleanlinessScore": 81,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 92.32
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.565Z",
+        "status": "Critical",
+        "attributes": {
+          "visitorsToday": 738,
+          "cleanlinessScore": 79,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 90.22
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 751,
+          "cleanlinessScore": 80,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 90.31
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 739,
+          "cleanlinessScore": 83,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 88.24
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 757,
+          "cleanlinessScore": 81,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 87.3
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.565Z",
+        "status": "Warning",
+        "attributes": {
+          "visitorsToday": 733,
+          "cleanlinessScore": 83,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 88.46
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.565Z",
+        "status": "Operational",
+        "attributes": {
+          "visitorsToday": 762,
+          "cleanlinessScore": 85,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 88.14
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.565Z",
+        "status": "Warning",
+        "attributes": {
+          "visitorsToday": 759,
+          "cleanlinessScore": 83,
+          "securityPatrolsActive": 2,
+          "facilitiesOperationalPercent": 87.69
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "school",
+    "name": "School",
+    "category": "school",
+    "location": {
+      "lat": 22.348,
+      "lng": 73.166
+    },
+    "staticInfo": {
+      "totalStudents": 950,
+      "totalTeachers": 55,
+      "established": 1980
+    },
+    "currentStatus": "Operational",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 852,
+          "teachersPresent": 51,
+          "busesActive": 8,
+          "attendanceRatePercent": 93.03
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 825,
+          "teachersPresent": 52,
+          "busesActive": 8,
+          "attendanceRatePercent": 92.91
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 832,
+          "teachersPresent": 52,
+          "busesActive": 8,
+          "attendanceRatePercent": 91.58
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 854,
+          "teachersPresent": 52,
+          "busesActive": 8,
+          "attendanceRatePercent": 88.84
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.565Z",
+        "status": "Warning",
+        "attributes": {
+          "studentsPresent": 846,
+          "teachersPresent": 50,
+          "busesActive": 8,
+          "attendanceRatePercent": 90.9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 837,
+          "teachersPresent": 51,
+          "busesActive": 8,
+          "attendanceRatePercent": 89.67
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 838,
+          "teachersPresent": 50,
+          "busesActive": 8,
+          "attendanceRatePercent": 86.28
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 865,
+          "teachersPresent": 49,
+          "busesActive": 8,
+          "attendanceRatePercent": 88.62
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 832,
+          "teachersPresent": 50,
+          "busesActive": 8,
+          "attendanceRatePercent": 86.46
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 863,
+          "teachersPresent": 52,
+          "busesActive": 8,
+          "attendanceRatePercent": 88.41
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 849,
+          "teachersPresent": 51,
+          "busesActive": 8,
+          "attendanceRatePercent": 86.07
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 857,
+          "teachersPresent": 53,
+          "busesActive": 8,
+          "attendanceRatePercent": 89.22
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.565Z",
+        "status": "Critical",
+        "attributes": {
+          "studentsPresent": 867,
+          "teachersPresent": 52,
+          "busesActive": 8,
+          "attendanceRatePercent": 92.36
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.565Z",
+        "status": "Critical",
+        "attributes": {
+          "studentsPresent": 893,
+          "teachersPresent": 53,
+          "busesActive": 8,
+          "attendanceRatePercent": 92.84
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 879,
+          "teachersPresent": 51,
+          "busesActive": 8,
+          "attendanceRatePercent": 93.8
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.565Z",
+        "status": "Maintenance",
+        "attributes": {
+          "studentsPresent": 874,
+          "teachersPresent": 53,
+          "busesActive": 8,
+          "attendanceRatePercent": 96.27
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 861,
+          "teachersPresent": 53,
+          "busesActive": 8,
+          "attendanceRatePercent": 94.19
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.565Z",
+        "status": "Warning",
+        "attributes": {
+          "studentsPresent": 833,
+          "teachersPresent": 54,
+          "busesActive": 8,
+          "attendanceRatePercent": 92.72
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 829,
+          "teachersPresent": 56,
+          "busesActive": 8,
+          "attendanceRatePercent": 94.16
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 805,
+          "teachersPresent": 57,
+          "busesActive": 8,
+          "attendanceRatePercent": 95.09
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.565Z",
+        "status": "Maintenance",
+        "attributes": {
+          "studentsPresent": 820,
+          "teachersPresent": 56,
+          "busesActive": 8,
+          "attendanceRatePercent": 96.05
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.565Z",
+        "status": "Warning",
+        "attributes": {
+          "studentsPresent": 809,
+          "teachersPresent": 57,
+          "busesActive": 8,
+          "attendanceRatePercent": 92.7
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.565Z",
+        "status": "Maintenance",
+        "attributes": {
+          "studentsPresent": 795,
+          "teachersPresent": 59,
+          "busesActive": 8,
+          "attendanceRatePercent": 94.49
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.565Z",
+        "status": "Maintenance",
+        "attributes": {
+          "studentsPresent": 783,
+          "teachersPresent": 60,
+          "busesActive": 8,
+          "attendanceRatePercent": 93.03
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.565Z",
+        "status": "Critical",
+        "attributes": {
+          "studentsPresent": 809,
+          "teachersPresent": 60,
+          "busesActive": 8,
+          "attendanceRatePercent": 92.38
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.565Z",
+        "status": "Maintenance",
+        "attributes": {
+          "studentsPresent": 830,
+          "teachersPresent": 59,
+          "busesActive": 8,
+          "attendanceRatePercent": 94.59
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 811,
+          "teachersPresent": 57,
+          "busesActive": 8,
+          "attendanceRatePercent": 95.37
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.565Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 803,
+          "teachersPresent": 56,
+          "busesActive": 8,
+          "attendanceRatePercent": 92.5
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.565Z",
+        "status": "Critical",
+        "attributes": {
+          "studentsPresent": 772,
+          "teachersPresent": 55,
+          "busesActive": 8,
+          "attendanceRatePercent": 90.3
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.565Z",
+        "status": "Maintenance",
+        "attributes": {
+          "studentsPresent": 798,
+          "teachersPresent": 56,
+          "busesActive": 8,
+          "attendanceRatePercent": 90.25
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "college",
+    "name": "College",
+    "category": "college",
+    "location": {
+      "lat": 22.348,
+      "lng": 73.179
+    },
+    "staticInfo": {
+      "totalStudents": 3200,
+      "totalFaculty": 140,
+      "established": 1965
+    },
+    "currentStatus": "Operational",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2557,
+          "facultyPresent": 123,
+          "eventsToday": 1,
+          "wifiUptimePercent": 95.01
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2599,
+          "facultyPresent": 120,
+          "eventsToday": 1,
+          "wifiUptimePercent": 92.49
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.566Z",
+        "status": "Maintenance",
+        "attributes": {
+          "studentsPresent": 2687,
+          "facultyPresent": 118,
+          "eventsToday": 1,
+          "wifiUptimePercent": 92.05
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2791,
+          "facultyPresent": 117,
+          "eventsToday": 1,
+          "wifiUptimePercent": 94.7
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.566Z",
+        "status": "Maintenance",
+        "attributes": {
+          "studentsPresent": 2692,
+          "facultyPresent": 119,
+          "eventsToday": 1,
+          "wifiUptimePercent": 91.22
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.566Z",
+        "status": "Critical",
+        "attributes": {
+          "studentsPresent": 2674,
+          "facultyPresent": 119,
+          "eventsToday": 1,
+          "wifiUptimePercent": 93.34
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.566Z",
+        "status": "Critical",
+        "attributes": {
+          "studentsPresent": 2692,
+          "facultyPresent": 115,
+          "eventsToday": 1,
+          "wifiUptimePercent": 96.35
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.566Z",
+        "status": "Warning",
+        "attributes": {
+          "studentsPresent": 2716,
+          "facultyPresent": 119,
+          "eventsToday": 1,
+          "wifiUptimePercent": 94.11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2713,
+          "facultyPresent": 122,
+          "eventsToday": 1,
+          "wifiUptimePercent": 94.5
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2692,
+          "facultyPresent": 126,
+          "eventsToday": 1,
+          "wifiUptimePercent": 90.83
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2668,
+          "facultyPresent": 130,
+          "eventsToday": 1,
+          "wifiUptimePercent": 90.3
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2635,
+          "facultyPresent": 130,
+          "eventsToday": 1,
+          "wifiUptimePercent": 92.48
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.566Z",
+        "status": "Warning",
+        "attributes": {
+          "studentsPresent": 2572,
+          "facultyPresent": 134,
+          "eventsToday": 1,
+          "wifiUptimePercent": 93.84
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2584,
+          "facultyPresent": 134,
+          "eventsToday": 1,
+          "wifiUptimePercent": 94.33
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.566Z",
+        "status": "Warning",
+        "attributes": {
+          "studentsPresent": 2647,
+          "facultyPresent": 139,
+          "eventsToday": 1,
+          "wifiUptimePercent": 92.61
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2593,
+          "facultyPresent": 141,
+          "eventsToday": 1,
+          "wifiUptimePercent": 93.17
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.566Z",
+        "status": "Maintenance",
+        "attributes": {
+          "studentsPresent": 2547,
+          "facultyPresent": 137,
+          "eventsToday": 1,
+          "wifiUptimePercent": 92.8
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.566Z",
+        "status": "Warning",
+        "attributes": {
+          "studentsPresent": 2612,
+          "facultyPresent": 134,
+          "eventsToday": 1,
+          "wifiUptimePercent": 93.15
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2618,
+          "facultyPresent": 130,
+          "eventsToday": 1,
+          "wifiUptimePercent": 90.76
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2629,
+          "facultyPresent": 134,
+          "eventsToday": 1,
+          "wifiUptimePercent": 92.52
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2683,
+          "facultyPresent": 139,
+          "eventsToday": 1,
+          "wifiUptimePercent": 92.87
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.566Z",
+        "status": "Critical",
+        "attributes": {
+          "studentsPresent": 2624,
+          "facultyPresent": 134,
+          "eventsToday": 1,
+          "wifiUptimePercent": 91.74
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2666,
+          "facultyPresent": 138,
+          "eventsToday": 1,
+          "wifiUptimePercent": 88.57
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.566Z",
+        "status": "Warning",
+        "attributes": {
+          "studentsPresent": 2764,
+          "facultyPresent": 138,
+          "eventsToday": 1,
+          "wifiUptimePercent": 85.41
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2755,
+          "facultyPresent": 141,
+          "eventsToday": 1,
+          "wifiUptimePercent": 82.23
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2780,
+          "facultyPresent": 137,
+          "eventsToday": 1,
+          "wifiUptimePercent": 80.69
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2736,
+          "facultyPresent": 137,
+          "eventsToday": 1,
+          "wifiUptimePercent": 80.9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.566Z",
+        "status": "Maintenance",
+        "attributes": {
+          "studentsPresent": 2759,
+          "facultyPresent": 141,
+          "eventsToday": 1,
+          "wifiUptimePercent": 79.9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.566Z",
+        "status": "Operational",
+        "attributes": {
+          "studentsPresent": 2665,
+          "facultyPresent": 137,
+          "eventsToday": 1,
+          "wifiUptimePercent": 79.09
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.566Z",
+        "status": "Warning",
+        "attributes": {
+          "studentsPresent": 2619,
+          "facultyPresent": 132,
+          "eventsToday": 1,
+          "wifiUptimePercent": 76.64
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "riverfront",
+    "name": "Riverfront",
+    "category": "riverfront",
+    "location": {
+      "lat": 22.3562,
+      "lng": 73.17
+    },
+    "staticInfo": {
+      "lengthKm": 4,
+      "riverName": "Vishwamitri"
+    },
+    "currentStatus": "Operational",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 3.2,
+          "waterQualityIndex": 72,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.567Z",
+        "status": "Critical",
+        "attributes": {
+          "waterLevelMeters": 3.16,
+          "waterQualityIndex": 72,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.567Z",
+        "status": "Warning",
+        "attributes": {
+          "waterLevelMeters": 3.24,
+          "waterQualityIndex": 71,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 3.32,
+          "waterQualityIndex": 68,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 3.23,
+          "waterQualityIndex": 71,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 3.1,
+          "waterQualityIndex": 73,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 3.06,
+          "waterQualityIndex": 76,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 3,
+          "waterQualityIndex": 74,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 2.98,
+          "waterQualityIndex": 76,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.567Z",
+        "status": "Critical",
+        "attributes": {
+          "waterLevelMeters": 3.05,
+          "waterQualityIndex": 75,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.567Z",
+        "status": "Warning",
+        "attributes": {
+          "waterLevelMeters": 3.02,
+          "waterQualityIndex": 77,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.567Z",
+        "status": "Critical",
+        "attributes": {
+          "waterLevelMeters": 3.04,
+          "waterQualityIndex": 75,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.567Z",
+        "status": "Critical",
+        "attributes": {
+          "waterLevelMeters": 3.04,
+          "waterQualityIndex": 78,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.567Z",
+        "status": "Critical",
+        "attributes": {
+          "waterLevelMeters": 2.94,
+          "waterQualityIndex": 79,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 2.82,
+          "waterQualityIndex": 79,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.567Z",
+        "status": "Warning",
+        "attributes": {
+          "waterLevelMeters": 2.87,
+          "waterQualityIndex": 82,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.567Z",
+        "status": "Warning",
+        "attributes": {
+          "waterLevelMeters": 2.88,
+          "waterQualityIndex": 80,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.567Z",
+        "status": "Maintenance",
+        "attributes": {
+          "waterLevelMeters": 2.86,
+          "waterQualityIndex": 82,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.567Z",
+        "status": "Maintenance",
+        "attributes": {
+          "waterLevelMeters": 2.85,
+          "waterQualityIndex": 82,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.567Z",
+        "status": "Warning",
+        "attributes": {
+          "waterLevelMeters": 2.76,
+          "waterQualityIndex": 85,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 2.85,
+          "waterQualityIndex": 84,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 2.77,
+          "waterQualityIndex": 85,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.567Z",
+        "status": "Critical",
+        "attributes": {
+          "waterLevelMeters": 2.7,
+          "waterQualityIndex": 85,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 2.73,
+          "waterQualityIndex": 87,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.567Z",
+        "status": "Maintenance",
+        "attributes": {
+          "waterLevelMeters": 2.63,
+          "waterQualityIndex": 84,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.567Z",
+        "status": "Warning",
+        "attributes": {
+          "waterLevelMeters": 2.71,
+          "waterQualityIndex": 86,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.567Z",
+        "status": "Warning",
+        "attributes": {
+          "waterLevelMeters": 2.61,
+          "waterQualityIndex": 84,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 2.67,
+          "waterQualityIndex": 81,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 2.59,
+          "waterQualityIndex": 84,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.567Z",
+        "status": "Operational",
+        "attributes": {
+          "waterLevelMeters": 2.69,
+          "waterQualityIndex": 82,
+          "boatsActive": 2,
+          "floodRiskLevel": "Low"
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "bus",
+    "name": "Bus Terminal",
+    "category": "bus",
+    "location": {
+      "lat": 22.348,
+      "lng": 73.192
+    },
+    "staticInfo": {
+      "platforms": 14,
+      "established": 2001
+    },
+    "currentStatus": "Operational",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.568Z",
+        "status": "Maintenance",
+        "attributes": {
+          "busesActive": 24,
+          "passengersToday": 6055,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 24,
+          "passengersToday": 5926,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 5767,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.568Z",
+        "status": "Critical",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 5876,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.568Z",
+        "status": "Maintenance",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 5861,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.568Z",
+        "status": "Maintenance",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 5997,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 26,
+          "passengersToday": 5829,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 26,
+          "passengersToday": 5858,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 27,
+          "passengersToday": 5842,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 27,
+          "passengersToday": 5965,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.568Z",
+        "status": "Critical",
+        "attributes": {
+          "busesActive": 26,
+          "passengersToday": 6183,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 6204,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.568Z",
+        "status": "Critical",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 6126,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.568Z",
+        "status": "Maintenance",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 6325,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 6416,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.568Z",
+        "status": "Maintenance",
+        "attributes": {
+          "busesActive": 26,
+          "passengersToday": 6502,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.568Z",
+        "status": "Warning",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 6339,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.568Z",
+        "status": "Maintenance",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 6337,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.568Z",
+        "status": "Maintenance",
+        "attributes": {
+          "busesActive": 24,
+          "passengersToday": 6123,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 24,
+          "passengersToday": 6022,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.568Z",
+        "status": "Warning",
+        "attributes": {
+          "busesActive": 24,
+          "passengersToday": 6149,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 24,
+          "passengersToday": 6118,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.568Z",
+        "status": "Warning",
+        "attributes": {
+          "busesActive": 23,
+          "passengersToday": 6156,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 24,
+          "passengersToday": 6373,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.568Z",
+        "status": "Maintenance",
+        "attributes": {
+          "busesActive": 24,
+          "passengersToday": 6229,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.568Z",
+        "status": "Critical",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 6396,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 6616,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 6550,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.568Z",
+        "status": "Maintenance",
+        "attributes": {
+          "busesActive": 25,
+          "passengersToday": 6294,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.568Z",
+        "status": "Operational",
+        "attributes": {
+          "busesActive": 24,
+          "passengersToday": 6084,
+          "delayedBuses": 2,
+          "avgWaitTimeMin": 11
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "railway",
+    "name": "Railway Station",
+    "category": "railway",
+    "location": {
+      "lat": 22.348,
+      "lng": 73.204
+    },
+    "staticInfo": {
+      "platforms": 8,
+      "established": 1955
+    },
+    "currentStatus": "Maintenance",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.569Z",
+        "status": "Warning",
+        "attributes": {
+          "trainsScheduledToday": 70,
+          "trainsDelayed": 3,
+          "passengersToday": 18782,
+          "platformsOccupiedPercent": 59.74
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 68,
+          "trainsDelayed": 3,
+          "passengersToday": 18477,
+          "platformsOccupiedPercent": 57.42
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.569Z",
+        "status": "Warning",
+        "attributes": {
+          "trainsScheduledToday": 66,
+          "trainsDelayed": 3,
+          "passengersToday": 18891,
+          "platformsOccupiedPercent": 56
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.569Z",
+        "status": "Critical",
+        "attributes": {
+          "trainsScheduledToday": 65,
+          "trainsDelayed": 3,
+          "passengersToday": 18776,
+          "platformsOccupiedPercent": 54.03
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 67,
+          "trainsDelayed": 3,
+          "passengersToday": 18350,
+          "platformsOccupiedPercent": 55.55
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 69,
+          "trainsDelayed": 3,
+          "passengersToday": 19073,
+          "platformsOccupiedPercent": 54.56
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 71,
+          "trainsDelayed": 3,
+          "passengersToday": 19549,
+          "platformsOccupiedPercent": 55.91
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 69,
+          "trainsDelayed": 3,
+          "passengersToday": 18982,
+          "platformsOccupiedPercent": 56.16
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.569Z",
+        "status": "Critical",
+        "attributes": {
+          "trainsScheduledToday": 71,
+          "trainsDelayed": 3,
+          "passengersToday": 18682,
+          "platformsOccupiedPercent": 54.9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.569Z",
+        "status": "Warning",
+        "attributes": {
+          "trainsScheduledToday": 69,
+          "trainsDelayed": 3,
+          "passengersToday": 18649,
+          "platformsOccupiedPercent": 56.2
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 67,
+          "trainsDelayed": 3,
+          "passengersToday": 18327,
+          "platformsOccupiedPercent": 56.62
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.569Z",
+        "status": "Critical",
+        "attributes": {
+          "trainsScheduledToday": 68,
+          "trainsDelayed": 3,
+          "passengersToday": 17717,
+          "platformsOccupiedPercent": 55.44
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 70,
+          "trainsDelayed": 3,
+          "passengersToday": 17919,
+          "platformsOccupiedPercent": 57.45
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 68,
+          "trainsDelayed": 3,
+          "passengersToday": 18065,
+          "platformsOccupiedPercent": 55.84
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.569Z",
+        "status": "Critical",
+        "attributes": {
+          "trainsScheduledToday": 70,
+          "trainsDelayed": 3,
+          "passengersToday": 18356,
+          "platformsOccupiedPercent": 53.75
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.569Z",
+        "status": "Maintenance",
+        "attributes": {
+          "trainsScheduledToday": 70,
+          "trainsDelayed": 3,
+          "passengersToday": 18341,
+          "platformsOccupiedPercent": 54.18
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.569Z",
+        "status": "Warning",
+        "attributes": {
+          "trainsScheduledToday": 70,
+          "trainsDelayed": 3,
+          "passengersToday": 18248,
+          "platformsOccupiedPercent": 52.18
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.569Z",
+        "status": "Critical",
+        "attributes": {
+          "trainsScheduledToday": 72,
+          "trainsDelayed": 3,
+          "passengersToday": 18183,
+          "platformsOccupiedPercent": 52.93
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.569Z",
+        "status": "Warning",
+        "attributes": {
+          "trainsScheduledToday": 73,
+          "trainsDelayed": 3,
+          "passengersToday": 18356,
+          "platformsOccupiedPercent": 51.38
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.569Z",
+        "status": "Warning",
+        "attributes": {
+          "trainsScheduledToday": 70,
+          "trainsDelayed": 3,
+          "passengersToday": 17929,
+          "platformsOccupiedPercent": 52.94
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 72,
+          "trainsDelayed": 3,
+          "passengersToday": 17886,
+          "platformsOccupiedPercent": 54.27
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 74,
+          "trainsDelayed": 3,
+          "passengersToday": 17658,
+          "platformsOccupiedPercent": 52.38
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.569Z",
+        "status": "Warning",
+        "attributes": {
+          "trainsScheduledToday": 71,
+          "trainsDelayed": 3,
+          "passengersToday": 17021,
+          "platformsOccupiedPercent": 52.5
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.569Z",
+        "status": "Warning",
+        "attributes": {
+          "trainsScheduledToday": 70,
+          "trainsDelayed": 3,
+          "passengersToday": 17349,
+          "platformsOccupiedPercent": 53.13
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.569Z",
+        "status": "Critical",
+        "attributes": {
+          "trainsScheduledToday": 70,
+          "trainsDelayed": 3,
+          "passengersToday": 17648,
+          "platformsOccupiedPercent": 52.54
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.569Z",
+        "status": "Maintenance",
+        "attributes": {
+          "trainsScheduledToday": 71,
+          "trainsDelayed": 3,
+          "passengersToday": 16958,
+          "platformsOccupiedPercent": 54
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 73,
+          "trainsDelayed": 3,
+          "passengersToday": 17358,
+          "platformsOccupiedPercent": 55.9
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.569Z",
+        "status": "Maintenance",
+        "attributes": {
+          "trainsScheduledToday": 71,
+          "trainsDelayed": 3,
+          "passengersToday": 17375,
+          "platformsOccupiedPercent": 56.45
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.569Z",
+        "status": "Operational",
+        "attributes": {
+          "trainsScheduledToday": 72,
+          "trainsDelayed": 3,
+          "passengersToday": 16727,
+          "platformsOccupiedPercent": 57.84
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.569Z",
+        "status": "Maintenance",
+        "attributes": {
+          "trainsScheduledToday": 70,
+          "trainsDelayed": 3,
+          "passengersToday": 17237,
+          "platformsOccupiedPercent": 57.34
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "industrial",
+    "name": "Industrial Area",
+    "category": "industrial",
+    "location": {
+      "lat": 22.34,
+      "lng": 73.166
+    },
+    "staticInfo": {
+      "areaHectares": 25,
+      "factoriesCount": 30
+    },
+    "currentStatus": "Operational",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.570Z",
+        "status": "Warning",
+        "attributes": {
+          "powerConsumptionMW": 85,
+          "emissionLevelPpm": 207,
+          "workersPresent": 2184,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.570Z",
+        "status": "Warning",
+        "attributes": {
+          "powerConsumptionMW": 86,
+          "emissionLevelPpm": 209,
+          "workersPresent": 2158,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.570Z",
+        "status": "Maintenance",
+        "attributes": {
+          "powerConsumptionMW": 87,
+          "emissionLevelPpm": 205,
+          "workersPresent": 2110,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.570Z",
+        "status": "Critical",
+        "attributes": {
+          "powerConsumptionMW": 88,
+          "emissionLevelPpm": 208,
+          "workersPresent": 2137,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 89,
+          "emissionLevelPpm": 205,
+          "workersPresent": 2083,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 90,
+          "emissionLevelPpm": 211,
+          "workersPresent": 2111,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 88,
+          "emissionLevelPpm": 204,
+          "workersPresent": 2153,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.570Z",
+        "status": "Critical",
+        "attributes": {
+          "powerConsumptionMW": 85,
+          "emissionLevelPpm": 197,
+          "workersPresent": 2186,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 85,
+          "emissionLevelPpm": 203,
+          "workersPresent": 2217,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.570Z",
+        "status": "Warning",
+        "attributes": {
+          "powerConsumptionMW": 86,
+          "emissionLevelPpm": 208,
+          "workersPresent": 2229,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.570Z",
+        "status": "Critical",
+        "attributes": {
+          "powerConsumptionMW": 88,
+          "emissionLevelPpm": 200,
+          "workersPresent": 2288,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.570Z",
+        "status": "Maintenance",
+        "attributes": {
+          "powerConsumptionMW": 89,
+          "emissionLevelPpm": 196,
+          "workersPresent": 2291,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.570Z",
+        "status": "Maintenance",
+        "attributes": {
+          "powerConsumptionMW": 89,
+          "emissionLevelPpm": 197,
+          "workersPresent": 2288,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 90,
+          "emissionLevelPpm": 198,
+          "workersPresent": 2197,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 87,
+          "emissionLevelPpm": 192,
+          "workersPresent": 2235,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 89,
+          "emissionLevelPpm": 189,
+          "workersPresent": 2223,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 90,
+          "emissionLevelPpm": 192,
+          "workersPresent": 2293,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.570Z",
+        "status": "Critical",
+        "attributes": {
+          "powerConsumptionMW": 90,
+          "emissionLevelPpm": 194,
+          "workersPresent": 2360,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.570Z",
+        "status": "Critical",
+        "attributes": {
+          "powerConsumptionMW": 90,
+          "emissionLevelPpm": 187,
+          "workersPresent": 2307,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 92,
+          "emissionLevelPpm": 182,
+          "workersPresent": 2321,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.570Z",
+        "status": "Critical",
+        "attributes": {
+          "powerConsumptionMW": 94,
+          "emissionLevelPpm": 182,
+          "workersPresent": 2392,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.570Z",
+        "status": "Maintenance",
+        "attributes": {
+          "powerConsumptionMW": 95,
+          "emissionLevelPpm": 176,
+          "workersPresent": 2435,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 95,
+          "emissionLevelPpm": 179,
+          "workersPresent": 2369,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 96,
+          "emissionLevelPpm": 179,
+          "workersPresent": 2416,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.570Z",
+        "status": "Maintenance",
+        "attributes": {
+          "powerConsumptionMW": 99,
+          "emissionLevelPpm": 184,
+          "workersPresent": 2358,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 98,
+          "emissionLevelPpm": 187,
+          "workersPresent": 2377,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.570Z",
+        "status": "Warning",
+        "attributes": {
+          "powerConsumptionMW": 99,
+          "emissionLevelPpm": 190,
+          "workersPresent": 2445,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 98,
+          "emissionLevelPpm": 192,
+          "workersPresent": 2380,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.570Z",
+        "status": "Operational",
+        "attributes": {
+          "powerConsumptionMW": 97,
+          "emissionLevelPpm": 184,
+          "workersPresent": 2332,
+          "safetyIncidentsThisMonth": 1
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.570Z",
+        "status": "Warning",
+        "attributes": {
+          "powerConsumptionMW": 100,
+          "emissionLevelPpm": 189,
+          "workersPresent": 2329,
+          "safetyIncidentsThisMonth": 1
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "weather",
+    "name": "Weather Station",
+    "category": "weather",
+    "location": {
+      "lat": 22.34,
+      "lng": 73.192
+    },
+    "staticInfo": {
+      "established": 2005,
+      "elevationMeters": 45
+    },
+    "currentStatus": "Critical",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 27.69,
+          "humidityPercent": 63.1,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 92
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 27.4,
+          "humidityPercent": 61.33,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 94
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.571Z",
+        "status": "Warning",
+        "attributes": {
+          "temperatureC": 27.5,
+          "humidityPercent": 59.98,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 95
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.571Z",
+        "status": "Critical",
+        "attributes": {
+          "temperatureC": 28.48,
+          "humidityPercent": 59.75,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 96
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 27.64,
+          "humidityPercent": 59.66,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 94
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.571Z",
+        "status": "Warning",
+        "attributes": {
+          "temperatureC": 27.52,
+          "humidityPercent": 57.97,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 91
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 28.47,
+          "humidityPercent": 60.02,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 90
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 29.12,
+          "humidityPercent": 59.3,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 93
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.571Z",
+        "status": "Critical",
+        "attributes": {
+          "temperatureC": 29.73,
+          "humidityPercent": 60.43,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 95
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 29.7,
+          "humidityPercent": 58.2,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 95
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 30.19,
+          "humidityPercent": 59.54,
+          "windSpeedKmh": 14,
+          "rainfallMm": 0,
+          "airQualityIndex": 98
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 31.12,
+          "humidityPercent": 58.17,
+          "windSpeedKmh": 15,
+          "rainfallMm": 0,
+          "airQualityIndex": 99
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.571Z",
+        "status": "Warning",
+        "attributes": {
+          "temperatureC": 31.06,
+          "humidityPercent": 57.02,
+          "windSpeedKmh": 15,
+          "rainfallMm": 0,
+          "airQualityIndex": 98
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 31.53,
+          "humidityPercent": 57.61,
+          "windSpeedKmh": 15,
+          "rainfallMm": 0,
+          "airQualityIndex": 97
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.571Z",
+        "status": "Maintenance",
+        "attributes": {
+          "temperatureC": 30.71,
+          "humidityPercent": 57.41,
+          "windSpeedKmh": 15,
+          "rainfallMm": 0,
+          "airQualityIndex": 97
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.571Z",
+        "status": "Maintenance",
+        "attributes": {
+          "temperatureC": 30.79,
+          "humidityPercent": 56.64,
+          "windSpeedKmh": 15,
+          "rainfallMm": 0,
+          "airQualityIndex": 96
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.571Z",
+        "status": "Maintenance",
+        "attributes": {
+          "temperatureC": 31.95,
+          "humidityPercent": 55.13,
+          "windSpeedKmh": 16,
+          "rainfallMm": 0,
+          "airQualityIndex": 93
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.571Z",
+        "status": "Warning",
+        "attributes": {
+          "temperatureC": 31.94,
+          "humidityPercent": 53.98,
+          "windSpeedKmh": 16,
+          "rainfallMm": 0,
+          "airQualityIndex": 92
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 30.96,
+          "humidityPercent": 54.28,
+          "windSpeedKmh": 16,
+          "rainfallMm": 0,
+          "airQualityIndex": 91
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 31.07,
+          "humidityPercent": 55.04,
+          "windSpeedKmh": 16,
+          "rainfallMm": 0,
+          "airQualityIndex": 91
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 32.22,
+          "humidityPercent": 55.67,
+          "windSpeedKmh": 15,
+          "rainfallMm": 0,
+          "airQualityIndex": 89
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 31.28,
+          "humidityPercent": 54.07,
+          "windSpeedKmh": 15,
+          "rainfallMm": 0,
+          "airQualityIndex": 86
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.571Z",
+        "status": "Maintenance",
+        "attributes": {
+          "temperatureC": 30.96,
+          "humidityPercent": 52.15,
+          "windSpeedKmh": 15,
+          "rainfallMm": 0,
+          "airQualityIndex": 83
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 30.98,
+          "humidityPercent": 50.28,
+          "windSpeedKmh": 15,
+          "rainfallMm": 0,
+          "airQualityIndex": 80
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 30.31,
+          "humidityPercent": 49.95,
+          "windSpeedKmh": 16,
+          "rainfallMm": 0,
+          "airQualityIndex": 82
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 29.13,
+          "humidityPercent": 48.89,
+          "windSpeedKmh": 16,
+          "rainfallMm": 0,
+          "airQualityIndex": 81
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.571Z",
+        "status": "Warning",
+        "attributes": {
+          "temperatureC": 29.81,
+          "humidityPercent": 49.48,
+          "windSpeedKmh": 16,
+          "rainfallMm": 0,
+          "airQualityIndex": 78
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.571Z",
+        "status": "Operational",
+        "attributes": {
+          "temperatureC": 30.64,
+          "humidityPercent": 50.05,
+          "windSpeedKmh": 16,
+          "rainfallMm": 0,
+          "airQualityIndex": 76
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.571Z",
+        "status": "Maintenance",
+        "attributes": {
+          "temperatureC": 30.61,
+          "humidityPercent": 51.91,
+          "windSpeedKmh": 16,
+          "rainfallMm": 0,
+          "airQualityIndex": 78
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.571Z",
+        "status": "Critical",
+        "attributes": {
+          "temperatureC": 30.58,
+          "humidityPercent": 50.21,
+          "windSpeedKmh": 16,
+          "rainfallMm": 0,
+          "airQualityIndex": 80
+        }
+      }
+    ]
+  },
+  {
+    "buildingId": "command",
+    "name": "Command Centre",
+    "category": "command",
+    "location": {
+      "lat": 22.34,
+      "lng": 73.179
+    },
+    "staticInfo": {
+      "established": 2018,
+      "staffCapacity": 40
+    },
+    "currentStatus": "Maintenance",
+    "history": [
+      {
+        "timestamp": "2026-08-07T17:55:41.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 26,
+          "alertsActiveNow": 2,
+          "uptimePercent": 103.46
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:46.572Z",
+        "status": "Critical",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 25,
+          "alertsActiveNow": 2,
+          "uptimePercent": 103.32
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:51.572Z",
+        "status": "Warning",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 24,
+          "alertsActiveNow": 2,
+          "uptimePercent": 102.55
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:55:56.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 25,
+          "alertsActiveNow": 2,
+          "uptimePercent": 99.85
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:01.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 24,
+          "alertsActiveNow": 2,
+          "uptimePercent": 102.23
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:06.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 23,
+          "alertsActiveNow": 2,
+          "uptimePercent": 102.82
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:11.572Z",
+        "status": "Warning",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 24,
+          "alertsActiveNow": 2,
+          "uptimePercent": 106.81
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:16.572Z",
+        "status": "Maintenance",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 23,
+          "alertsActiveNow": 2,
+          "uptimePercent": 108.11
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:21.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 23,
+          "alertsActiveNow": 2,
+          "uptimePercent": 105.64
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:26.572Z",
+        "status": "Maintenance",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 24,
+          "alertsActiveNow": 2,
+          "uptimePercent": 102.57
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:31.572Z",
+        "status": "Warning",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 24,
+          "alertsActiveNow": 2,
+          "uptimePercent": 100.63
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:36.572Z",
+        "status": "Critical",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 24,
+          "alertsActiveNow": 2,
+          "uptimePercent": 104.06
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:41.572Z",
+        "status": "Maintenance",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 24,
+          "alertsActiveNow": 2,
+          "uptimePercent": 106.54
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:46.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 24,
+          "alertsActiveNow": 2,
+          "uptimePercent": 109.57
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:51.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 24,
+          "alertsActiveNow": 2,
+          "uptimePercent": 105.73
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:56:56.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 25,
+          "alertsActiveNow": 2,
+          "uptimePercent": 108.77
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:01.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 25,
+          "alertsActiveNow": 2,
+          "uptimePercent": 112
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:06.572Z",
+        "status": "Critical",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 25,
+          "alertsActiveNow": 2,
+          "uptimePercent": 113.21
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:11.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 25,
+          "alertsActiveNow": 2,
+          "uptimePercent": 110.84
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:16.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 26,
+          "alertsActiveNow": 2,
+          "uptimePercent": 108.27
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:21.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 26,
+          "alertsActiveNow": 2,
+          "uptimePercent": 112.04
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:26.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 26,
+          "alertsActiveNow": 2,
+          "uptimePercent": 110.82
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:31.572Z",
+        "status": "Warning",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 27,
+          "alertsActiveNow": 2,
+          "uptimePercent": 113.8
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:36.572Z",
+        "status": "Maintenance",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 27,
+          "alertsActiveNow": 2,
+          "uptimePercent": 110.22
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:41.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 27,
+          "alertsActiveNow": 2,
+          "uptimePercent": 113.91
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:46.572Z",
+        "status": "Maintenance",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 27,
+          "alertsActiveNow": 2,
+          "uptimePercent": 111.46
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:51.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 27,
+          "alertsActiveNow": 2,
+          "uptimePercent": 111.6
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:57:56.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 28,
+          "alertsActiveNow": 2,
+          "uptimePercent": 112.29
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:01.572Z",
+        "status": "Critical",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 28,
+          "alertsActiveNow": 2,
+          "uptimePercent": 113.71
+        }
+      },
+      {
+        "timestamp": "2026-08-07T17:58:06.572Z",
+        "status": "Operational",
+        "attributes": {
+          "operatorsOnDuty": 12,
+          "systemsOnline": 27,
+          "alertsActiveNow": 2,
+          "uptimePercent": 113.01
+        }
+      }
+    ]
+  }
+]

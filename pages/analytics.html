@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Analytics | Virtual City Monitoring Platform</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="../css/city1.css">
+
+    <link rel="stylesheet"
+      href="../css/analytics.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     SIDEBAR
+====================================================== -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-logo">
+
+        <div class="logo-icon">
+            🏙️
+        </div>
+
+        <div>
+
+            <h2>Virtual City</h2>
+
+            <span>
+                Monitoring Platform
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <nav class="sidebar-nav">
+
+        <p class="nav-section-title">
+            MAIN
+        </p>
+
+
+        <a href="../city.html"
+           class="sidebar-link">
+
+            <span>▦</span>
+
+            <span>
+                Overview
+            </span>
+
+        </a>
+
+
+        <a href="../city.html#city-map"
+           class="sidebar-link">
+
+            <span>⌖</span>
+
+            <span>
+                City View
+            </span>
+
+        </a>
+
+
+        <a href="dashboard.html"
+           class="sidebar-link">
+
+            <span>▥</span>
+
+            <span>
+                Dashboard
+            </span>
+
+        </a>
+
+
+        <p class="nav-section-title">
+            MONITORING
+        </p>
+
+
+        <a href="../city.html"
+           class="sidebar-link">
+
+            <span>⚠</span>
+
+            <span>
+                Alerts
+            </span>
+
+        </a>
+
+
+        <a href="../city.html#services"
+           class="sidebar-link">
+
+            <span>◈</span>
+
+            <span>
+                Services
+            </span>
+
+        </a>
+
+
+        <p class="nav-section-title">
+            SYSTEM
+        </p>
+
+
+        <a href="analytics.html"
+           class="sidebar-link active">
+
+            <span>⌁</span>
+
+            <span>
+                Analytics
+            </span>
+
+        </a>
+
+
+        <a href="../city.html#settings"
+           class="sidebar-link">
+
+            <span>⚙</span>
+
+            <span>
+                Settings
+            </span>
+
+        </a>
+
+
+        <a href="account.html"
+           class="sidebar-link">
+
+            <span>◉</span>
+
+            <span>
+                My Account
+            </span>
+
+        </a>
+
+    </nav>
+
+</aside>
+
+
+<!-- =====================================================
+     MAIN CONTENT
+====================================================== -->
+
+<main class="main-content">
+
+
+    <!-- =================================================
+         TOP BAR
+    ================================================= -->
+
+    <header class="topbar">
+
+        <div class="topbar-left">
+
+            <button class="mobile-menu"
+                    id="mobileMenu">
+
+                ☰
+
+            </button>
+
+
+            <div>
+
+                <p class="breadcrumb">
+                    Smart City
+                </p>
+
+                <h1>
+                    Nova Nagar Analytics
+                </h1>
+
+            </div>
+
+        </div>
+
+
+        <div class="topbar-right">
+
+
+            <div class="weather-widget">
+
+                <span
+                    class="weather-icon"
+                    id="cityWeatherIcon">
+                    ☀
+                </span>
+
+                <div>
+
+                    <strong id="cityTemperature">
+                        --°C
+                    </strong>
+
+                    <small id="cityWeatherCondition">
+                        Loading...
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="top-status operational">
+
+                <span></span>
+
+                Operational
+
+            </div>
+
+
+            <div class="top-clock"
+                 id="clock">
+
+                --:-- --
+
+            </div>
+
+
+            <a href="account.html"
+               class="user-profile">
+
+                <div class="user-avatar"
+                     id="userAvatar">
+                    U
+                </div>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =================================================
+         PAGE CONTENT
+    ================================================= -->
+
+    <div class="page-content">
+
+        <section class="analytics-section">
+
+    <div class="analytics-header">
+
+        <div class="analytics-header-left">
+
+            <p class="analytics-eyebrow">
+                CITY INTELLIGENCE
+            </p>
+
+            <h2>
+                Reports & Analytics
+            </h2>
+
+            <p class="analytics-description">
+                Historical performance, incidents, services and city-wide trends.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- ANALYSIS PERIOD -->
+
+    <div class="analytics-toolbar">
+
+    <div class="analytics-filter-group">
+
+        <span class="analytics-filter-label">
+            Analysis Period
+        </span>
+
+        <select
+            id="analyticsPeriod"
+            class="analytics-select">
+
+            <option value="today">
+                Today
+            </option>
+
+            <option value="7days" selected>
+                Last 7 Days
+            </option>
+
+            <option value="30days">
+                Last 30 Days
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <button
+        type="button"
+        id="downloadAnalyticsReport"
+        class="analytics-download-btn">
+
+        ↓ Download Report
+
+    </button>
+
+</div>
+
+
+
+    <!-- KPI CARDS -->
+
+    <div class="analytics-kpi-grid">
+
+
+        <!-- CITY HEALTH INDEX -->
+
+        <div class="analytics-kpi-card">
+
+            <span class="analytics-kpi-label">
+                City Health Index
+            </span>
+
+            <strong
+                class="analytics-kpi-value"
+                id="cityHealthValue">
+                --
+            </strong>
+
+            <span
+                class="analytics-kpi-sub"
+                id="cityHealthSub">
+                Calculating...
+            </span>
+
+        </div>
+
+
+        <!-- OPERATIONAL FACILITIES -->
+
+        <div class="analytics-kpi-card">
+
+            <span class="analytics-kpi-label">
+                Operational Facilities
+            </span>
+
+            <strong
+                class="analytics-kpi-value"
+                id="operationalFacilitiesValue">
+                --
+            </strong>
+
+            <span
+                class="analytics-kpi-sub"
+                id="operationalFacilitiesSub">
+                Loading facility status...
+            </span>
+
+        </div>
+
+
+        <!-- ACTIVE INCIDENTS -->
+
+        <div class="analytics-kpi-card">
+
+                <span class="analytics-kpi-label">
+                Incidents in Period
+            </span>
+
+            <strong
+                class="analytics-kpi-value"
+                id="activeIncidentsValue">
+                --
+            </strong>
+   
+            <span
+            class="analytics-kpi-sub"
+            id="activeIncidentsSub">
+            Loading incident history...
+        </span>
+        </div>
+
+
+        <!-- SERVICE AVAILABILITY -->
+
+        <div class="analytics-kpi-card">
+
+            <span class="analytics-kpi-label">
+                Service Availability
+            </span>
+
+            <strong
+                class="analytics-kpi-value"
+                id="serviceAvailabilityValue">
+                --
+            </strong>
+
+            <span
+                class="analytics-kpi-sub"
+                id="serviceAvailabilitySub">
+                Based on current services
+            </span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+<!-- <section class="analytics-section">
+
+    <div class="analytics-section-heading">
+
+        <div>
+
+            <h3>
+                City Readiness Trend
+            </h3>
+
+        </div>
+
+        <span>
+            Historical facility readiness
+        </span>
+
+    </div>
+
+
+    <div class="analytics-panel">
+
+        <div
+            id="readinessChart"
+            class="analytics-chart">
+
+        </div>
+
+    </div>
+
+</section> -->
+
+<!-- =====================================================
+     INCIDENT ANALYTICS
+===================================================== -->
+
+<section class="analytics-section">
+
+    <div class="analytics-section-heading">
+
+        <div>
+
+            <h3>
+                Incident Analytics
+            </h3>
+
+        </div>
+
+        <span>
+            Alert activity and incident distribution
+        </span>
+
+    </div>
+
+
+    <div class="incident-kpi-grid">
+
+        <!-- TOTAL INCIDENTS -->
+
+        <div class="incident-kpi-card">
+
+            <span class="incident-kpi-label">
+                Total Incidents
+            </span>
+
+            <strong id="totalIncidentsValue">
+                --
+            </strong>
+
+            <span id="totalIncidentsSub">
+                All recorded incidents
+            </span>
+
+        </div>
+
+
+        <!-- ACTIVE -->
+
+        <div class="incident-kpi-card">
+
+            <span class="incident-kpi-label">
+                Active
+            </span>
+
+            <strong id="incidentActiveValue">
+                --
+            </strong>
+
+            <span>
+                Currently active
+            </span>
+
+        </div>
+
+
+        <!-- CRITICAL -->
+
+        <div class="incident-kpi-card">
+
+            <span class="incident-kpi-label">
+                Critical
+            </span>
+
+            <strong id="incidentCriticalValue">
+                --
+            </strong>
+
+            <span>
+                Critical severity
+            </span>
+
+        </div>
+
+
+        <!-- WARNING -->
+
+        <div class="incident-kpi-card">
+
+            <span class="incident-kpi-label">
+                Warning
+            </span>
+
+            <strong id="incidentWarningValue">
+                --
+            </strong>
+
+            <span>
+                Warning severity
+            </span>
+
+        </div>
+
+
+        <!-- RESOLVED -->
+
+        <div class="incident-kpi-card">
+
+            <span class="incident-kpi-label">
+                Resolved
+            </span>
+
+            <strong id="incidentResolvedValue">
+                --
+            </strong>
+
+            <span>
+                Resolved incidents
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- INCIDENT ANALYSIS -->
+
+    <div class="incident-analysis-grid">
+
+
+        <!-- INCIDENTS BY TYPE -->
+
+        <div class="analytics-panel">
+
+            <div class="analytics-panel-heading">
+
+                <strong>
+                    Incidents by Type
+                </strong>
+
+                <span>
+                    Alert distribution
+                </span>
+
+            </div>
+
+
+            <div
+                id="incidentTypeChart"
+                class="incident-type-chart">
+            </div>
+
+        </div>
+
+
+        <!-- INCIDENT SUMMARY -->
+
+        <div class="analytics-panel">
+
+            <div class="analytics-panel-heading">
+
+                <strong>
+                    Incident Summary
+                </strong>
+
+                <span>
+                    Current alert status
+                </span>
+
+            </div>
+
+
+            <div
+                id="incidentSummary"
+                class="incident-summary">
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     BUILDING PERFORMANCE
+===================================================== -->
+
+<section class="analytics-section">
+
+    <div class="analytics-section-heading">
+
+        <div>
+
+            <h3>
+                Building Performance
+            </h3>
+
+        </div>
+
+        <span>
+            Facility-level operational overview
+        </span>
+
+    </div>
+
+
+    <div class="building-performance-panel">
+
+        <div class="building-performance-toolbar">
+
+            <div>
+
+                <strong>
+                    Monitored Facilities
+                </strong>
+
+                <span>
+                    11 facilities
+                </span>
+
+            </div>
+
+
+            <input
+                type="text"
+                id="buildingSearch"
+                class="building-search"
+                placeholder="Search building..."
+            >
+
+        </div>
+
+
+        <div class="building-table-wrapper">
+
+            <table class="building-performance-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Building
+                        </th>
+
+                        <th>
+                            Category
+                        </th>
+
+                        <th>
+                            Status
+                        </th>
+
+                        <th>
+                            Readiness
+                        </th>
+
+                        <th>
+                            Incidents
+                        </th>
+
+                        <th>
+                            Last Updated
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="buildingPerformanceBody">
+
+                    <tr>
+
+                        <td
+                            colspan="6"
+                            class="building-table-loading">
+
+                            Loading facility data...
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+    </div>
+
+
+</main>
+
+<script src="../js/analytics.js"></script>
+
+</body>
+
+</html>

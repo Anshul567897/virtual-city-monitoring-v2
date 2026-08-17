@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <title>Virtual City Monitoring Platform</title>
+
+    <link rel="stylesheet"
+          href="css/city1.css">
+
+
+    <!-- =====================================================
+         HERO SKYLINE STYLING
+    ====================================================== -->
+
+    <style>
+
+        .welcome-section {
+            position: relative;
+            overflow: hidden;
+        }
+
+
+        /* Skyline background */
+
+        .welcome-skyline {
+
+            position: absolute;
+
+            inset: 0;
+
+            z-index: 0;
+
+            pointer-events: none;
+
+            background-image:
+
+                /* Dark horizontal overlay */
+
+                linear-gradient(
+                    90deg,
+                    rgba(5, 16, 29, 0.98) 0%,
+                    rgba(5, 16, 29, 0.82) 34%,
+                    rgba(5, 16, 29, 0.52) 68%,
+                    rgba(5, 16, 29, 0.72) 100%
+                ),
+
+                /* Bottom fade */
+
+                linear-gradient(
+                    0deg,
+                    rgba(5, 16, 29, 1) 0%,
+                    rgba(5, 16, 29, 0.12) 48%,
+                    rgba(5, 16, 29, 0.45) 100%
+                ),
+
+                /* Skyline image */
+
+                url("assest/background/skyline.png");
+
+
+            background-size: cover;
+
+            background-position: center bottom;
+
+            background-repeat: no-repeat;
+
+            opacity: 0.72;
+
+        }
+
+
+        /* Fade skyline into the page */
+
+        .welcome-section::after {
+
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+
+            right: 0;
+
+            bottom: 0;
+
+            height: 34%;
+
+            background:
+
+                linear-gradient(
+                    to bottom,
+                    transparent,
+                    rgba(5, 16, 29, 0.96)
+                );
+
+            pointer-events: none;
+
+            z-index: 0;
+
+        }
+
+
+        /* Keep hero content above skyline */
+
+        .welcome-section .welcome-text,
+        .welcome-section .welcome-status {
+
+            position: relative;
+
+            z-index: 2;
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     LOADING SCREEN
+===================================================== -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-icon">
+            🏙️
+        </div>
+
+        <h1>SMART CITY</h1>
+
+        <h2>Monitoring Platform</h2>
+
+        <div class="loader-bar">
+
+            <div class="loader-progress"></div>
+
+        </div>
+
+        <p>Loading city systems...</p>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     SIDEBAR
+===================================================== -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-logo">
+
+        <div class="logo-icon">
+            🏙️
+        </div>
+
+        <div>
+
+            <h2>Virtual City</h2>
+
+            <span>
+                Monitoring Platform
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <nav class="sidebar-nav">
+
+        <p class="nav-section-title">
+            MAIN
+        </p>
+
+
+        <a href="#overview"
+           class="sidebar-link active">
+
+            <span>▦</span>
+
+            <span>
+                Overview
+            </span>
+
+        </a>
+
+
+        <a href="#city-map"
+           class="sidebar-link">
+
+            <span>⌖</span>
+
+            <span>
+                City View
+            </span>
+
+        </a>
+
+
+        <a href="pages/dashboard.html"
+           class="sidebar-link">
+
+            <span>▥</span>
+
+            <span>
+                Dashboard
+            </span>
+
+        </a>
+
+
+        <p class="nav-section-title">
+            MONITORING
+        </p>
+
+
+        <a href="#"
+        class="sidebar-link"
+        id="alertsNavLink">
+
+            <span>⚠</span>
+
+            <span>
+                Alerts
+            </span>
+
+            <span
+                class="alert-count"
+                id="alertCount">
+                0
+            </span>
+
+        </a>
+
+        <!-- <a href="#reports"
+           class="sidebar-link">
+
+            <span>▤</span>
+
+            <span>
+                Reports
+            </span>
+
+        </a> -->
+
+
+        <a href="#services"
+           class="sidebar-link">
+
+            <span>◈</span>
+
+            <span>
+                Services
+            </span>
+
+        </a>
+
+<p class="nav-section-title">
+    SYSTEM
+</p>
+
+<a href="pages/analytics.html"
+   class="sidebar-link">
+
+    <span>⌁</span>
+
+    <span>
+        Analytics
+    </span>
+
+</a>
+
+<a href="#settings"
+   class="sidebar-link">
+
+    <span>⚙</span>
+
+    <span>
+        Settings
+    </span>
+
+</a>
+
+<a href="pages/account.html"
+   class="sidebar-link">
+
+    <span>◉</span>
+
+    <span>
+        My Account
+    </span>
+
+</a>
+    </nav>
+
+
+
+</aside>
+
+
+
+<!-- =====================================================
+     MAIN CONTENT
+===================================================== -->
+
+<main class="main-content">
+
+
+    <!-- =================================================
+         TOP BAR
+    ================================================= -->
+
+    <header class="topbar">
+
+        <div class="topbar-left">
+
+            <button class="mobile-menu"
+                    id="mobileMenu">
+
+                ☰
+
+            </button>
+
+
+            <div>
+
+                <p class="breadcrumb">
+                    Smart City
+                </p>
+
+                <h1>
+                    Nova Nagar Monitoring Center
+                </h1>
+
+            </div>
+
+        </div>
+
+
+        <div class="topbar-right">
+
+
+            <div class="weather-widget">
+
+                <span
+                    class="weather-icon"
+                    id="cityWeatherIcon">
+                    ☀
+                </span>
+
+                <div>
+
+                    <strong id="cityTemperature">
+                        --°C
+                    </strong>
+
+                    <small id="cityWeatherCondition">
+                        Loading...
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="top-status operational">
+
+                <span></span>
+
+                Operational
+
+            </div>
+
+
+            <div class="top-clock"
+                 id="clock">
+
+                10:45 AM
+
+            </div>
+
+        <a href="pages/account.html" class="user-profile">
+
+            <div class="user-avatar" id="userAvatar">
+                U
+            </div>
+
+        </a>
+
+    </div> <!-- closes topbar-right -->
+
+
+    </header>
+
+
+
+    <!-- =================================================
+         PAGE CONTENT
+    ================================================= -->
+
+    <div class="page-content">
+
+
+        <!-- =================================================
+             HERO / WELCOME
+        ================================================= -->
+
+        <section class="welcome-section"
+                 id="overview">
+
+
+            <!-- =================================================
+                 SKYLINE BACKGROUND
+            ================================================= -->
+
+            <div class="welcome-skyline"
+                 aria-hidden="true">
+            </div>
+
+
+            <!-- =================================================
+                 HERO CONTENT
+            ================================================= -->
+
+            <div class="welcome-text">
+
+                <p class="section-eyebrow">
+                    SMART CITY OPERATIONS
+                </p>
+
+                <h2>
+
+                    Monitor your city
+
+                    <span>
+                        in real time.
+                    </span>
+
+                </h2>
+
+                <p>
+
+                    Monitor healthcare, emergency services,
+                    transportation, energy, education and
+                    other city infrastructure from one
+                    centralized platform.
+
+                </p>
+
+
+                <div class="welcome-actions">
+
+                    <a href="#city-map"
+                       class="primary-btn">
+
+                        Explore City
+
+                        <span>
+                            →
+                        </span>
+
+                    </a>
+
+
+                    <a href="pages/dashboard.html"
+                       class="secondary-btn">
+
+                        View Dashboard
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 LIVE STATUS
+            ================================================= -->
+
+            <div class="welcome-status">
+
+                <div class="live-indicator">
+
+                    <span class="live-dot"></span>
+
+                    LIVE
+
+                </div>
+
+                <p>
+
+                    City systems are being monitored
+
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             CITY STATUS OVERVIEW
+        ================================================= -->
+
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-eyebrow">
+                        CITY OVERVIEW
+                    </p>
+
+                    <h2>
+                        Current Status
+                    </h2>
+
+                </div>
+
+                <span class="last-sync">
+                    Live monitoring
+                </span>
+
+            </div>
+
+
+            <div class="status-grid">
+
+
+                <!-- Operational -->
+
+                <div class="status-card operational-card">
+
+                    <div class="status-card-icon">
+                        ✓
+                    </div>
+
+                    <div>
+
+                        <strong id="operationalCount">
+                            0
+                        </strong>
+
+                        <span>
+                            Operational
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Warning -->
+
+                <div class="status-card warning-card">
+
+                    <div class="status-card-icon">
+                        !
+                    </div>
+
+                    <div>
+
+                        <strong id="warningCount">
+                            0
+                        </strong>
+
+                        <span>
+                            Warning
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Critical -->
+
+                <div class="status-card critical-card">
+
+                    <div class="status-card-icon">
+                        ⚠
+                    </div>
+
+                    <div>
+
+                        <strong id="criticalCount">
+                            0
+                        </strong>
+
+                        <span>
+                            Critical
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Total -->
+
+                <div class="status-card total-card">
+
+                    <div class="status-card-icon">
+                        ▦
+                    </div>
+
+                    <div>
+
+                        <strong id="totalServices">
+                            0
+                        </strong>
+
+                        <span>
+                            Total Services
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             QUICK ACTIONS
+        ================================================= -->
+
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-eyebrow">
+                        QUICK ACTIONS
+                    </p>
+
+                    <h2>
+                        City Operations
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="quick-actions">
+
+
+                <button class="quick-action"
+                        id="addAlertBtn">
+
+                    <span class="quick-icon alert-icon">
+                        ⚠
+                    </span>
+
+                    <span>
+
+                        <strong>
+                            Add Alert
+                        </strong>
+
+                        <small>
+                            Create a city alert
+                        </small>
+
+                    </span>
+
+                </button>
+
+
+
+                <button class="quick-action"
+                        id="reportBtn">
+
+                    <span class="quick-icon report-icon">
+                        ▤
+                    </span>
+
+                    <span>
+
+                        <strong>
+                            Generate Report
+                        </strong>
+
+                        <small>
+                            View city report
+                        </small>
+
+                    </span>
+
+                </button>
+
+
+
+                <button class="quick-action"
+                        id="settingsBtn">
+
+                    <span class="quick-icon settings-icon">
+                        ⚙
+                    </span>
+
+                    <span>
+
+                        <strong>
+                            System Settings
+                        </strong>
+
+                        <small>
+                            Manage platform
+                        </small>
+
+                    </span>
+
+                </button>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             LIVE CITY MAP
+        ================================================= -->
+
+        <section class="map-section"
+                 id="city-map">
+
+
+            <div class="map-header">
+
+                <div>
+
+                    <p class="section-eyebrow">
+                        CITY VIEW
+                    </p>
+
+                    <h2>
+                        Live City Map
+                    </h2>
+
+                    <p>
+                        Select a facility to view detailed
+                        monitoring information.
+                    </p>
+
+                </div>
+
+
+                <div class="map-live">
+
+                    <span></span>
+
+                    LIVE MAP
+
+                </div>
+
+            </div>
+
+
+
+            <div class="map-container">
+
+
+                <img src="assest/background/photo.night.png"
+                     class="background"
+                     alt="Virtual City Map">
+
+
+                <!-- ================= HOTSPOTS ================= -->
+
+
+                <!-- Hospital -->
+
+                <a href="building.html?category=hospital"
+                   class="hotspot hospital"
+                   data-building="hospital">
+                </a>
+
+
+                <!-- Police -->
+
+                <a href="building.html?category=police"
+                   class="hotspot police"
+                   data-building="police">
+                </a>
+
+
+                <!-- Fire -->
+
+                <a href="building.html?category=fire"
+                   class="hotspot fire"
+                   data-building="fire">
+                </a>
+
+
+                <!-- Power -->
+
+                <a href="building.html?category=powerplant"
+                   class="hotspot power"
+                   data-building="powerplant">
+                </a>
+
+
+                <!-- Park -->
+
+                <a href="building.html?category=park"
+                   class="hotspot park"
+                   data-building="park">
+                </a>
+
+
+                <!-- School -->
+
+                <a href="building.html?category=school"
+                   class="hotspot school"
+                   data-building="school">
+                </a>
+
+
+                <!-- College -->
+
+                <a href="building.html?category=college"
+                   class="hotspot college"
+                   data-building="college">
+                </a>
+
+
+                <!-- Bus -->
+
+                <a href="building.html?category=bus"
+                   class="hotspot bus"
+                   data-building="bus">
+                </a>
+
+
+                <!-- Railway -->
+
+                <a href="building.html?category=railway"
+                   class="hotspot railway"
+                   data-building="railway">
+                </a>
+
+
+                <!-- Industry -->
+
+                <a href="building.html?category=industrial"
+                   class="hotspot industry"
+                   data-building="industrial">
+                </a>
+
+
+                <!-- Weather -->
+
+                <a href="building.html?category=weather"
+                   class="hotspot weather"
+                   data-building="weather">
+                </a>
+
+
+                <!-- Map overlay -->
+
+                <div class="map-overlay">
+
+                    <div class="map-instruction">
+
+                        <span>
+                            ⌖
+                        </span>
+
+                        Click a facility to monitor
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- Map legend -->
+
+            <div class="map-footer">
+
+                <div class="map-legend">
+
+                    <span class="legend-title">
+                        STATUS
+                    </span>
+
+
+                    <span class="legend-item">
+
+                        <i class="legend-dot operational-dot"></i>
+
+                        Operational
+
+                    </span>
+
+
+                    <span class="legend-item">
+
+                        <i class="legend-dot warning-dot"></i>
+
+                        Warning
+
+                    </span>
+
+
+                    <span class="legend-item">
+
+                        <i class="legend-dot critical-dot"></i>
+
+                        Critical
+
+                    </span>
+
+                </div>
+
+
+                <div class="map-note">
+
+                    Click a building for detailed information
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CITY SERVICES
+        ================================================= -->
+
+        <section class="dashboard-section services-section"
+                 id="services">
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-eyebrow">
+                        CITY SERVICES
+                    </p>
+
+                    <h2>
+                        Infrastructure & Services
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="services-grid">
+
+
+                <a href="building.html?category=hospital"
+                   class="service-card healthcare">
+
+                    <span class="service-icon">
+                        🏥
+                    </span>
+
+                    <strong>
+                        Healthcare
+                    </strong>
+
+                    <small>
+                        Hospitals & medical services
+                    </small>
+
+                </a>
+
+
+                <a href="building.html?category=police"
+                   class="service-card safety">
+
+                    <span class="service-icon">
+                        🛡️
+                    </span>
+
+                    <strong>
+                        Public Safety
+                    </strong>
+
+                    <small>
+                        Police & security services
+                    </small>
+
+                </a>
+
+
+                <a href="building.html?category=fire"
+                   class="service-card emergency">
+
+                    <span class="service-icon">
+                        🚒
+                    </span>
+
+                    <strong>
+                        Emergency
+                    </strong>
+
+                    <small>
+                        Fire & emergency response
+                    </small>
+
+                </a>
+
+
+                <a href="building.html?category=powerplant"
+                   class="service-card energy">
+
+                    <span class="service-icon">
+                        ⚡
+                    </span>
+
+                    <strong>
+                        Energy
+                    </strong>
+
+                    <small>
+                        Power infrastructure
+                    </small>
+
+                </a>
+
+
+                <a href="building.html?category=bus"
+                   class="service-card transport">
+
+                    <span class="service-icon">
+                        🚌
+                    </span>
+
+                    <strong>
+                        Transport
+                    </strong>
+
+                    <small>
+                        Bus & public transport
+                    </small>
+
+                </a>
+
+
+                <a href="building.html?category=railway"
+                   class="service-card railway-service">
+
+                    <span class="service-icon">
+                        🚆
+                    </span>
+
+                    <strong>
+                        Railway
+                    </strong>
+
+                    <small>
+                        Railway infrastructure
+                    </small>
+
+                </a>
+
+
+                <a href="building.html?category=school"
+                   class="service-card education">
+
+                    <span class="service-icon">
+                        🏫
+                    </span>
+
+                    <strong>
+                        Education
+                    </strong>
+
+                    <small>
+                        Schools & colleges
+                    </small>
+
+                </a>
+
+
+                <a href="building.html?category=park"
+                   class="service-card environment">
+
+                    <span class="service-icon">
+                        🌳
+                    </span>
+
+                    <strong>
+                        Environment
+                    </strong>
+
+                    <small>
+                        Parks & public spaces
+                    </small>
+
+                </a>
+
+
+                <a href="building.html?category=industry"
+                   class="service-card industry-service">
+
+                    <span class="service-icon">
+                        🏭
+                    </span>
+
+                    <strong>
+                        Industry
+                    </strong>
+
+                    <small>
+                        Industrial infrastructure
+                    </small>
+
+                </a>
+
+
+                <a href="building.html?category=college"
+                   class="service-card college-service">
+
+                    <span class="service-icon">
+                        🎓
+                    </span>
+
+                    <strong>
+                        Higher Education
+                    </strong>
+
+                    <small>
+                        Colleges & universities
+                    </small>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             FOOTER
+        ================================================= -->
+
+        <footer class="footer">
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    🏙️
+                </div>
+
+                <div>
+
+                    <strong>
+                        Virtual City Monitoring Platform
+                    </strong>
+
+                    <p>
+                        Smart infrastructure monitoring
+                        and visualization system.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#overview">
+                    Overview
+                </a>
+
+                <a href="#city-map">
+                    City View
+                </a>
+
+                <a href="pages/dashboard.html">
+                    Dashboard
+                </a>
+
+                <a href="#services">
+                    Services
+                </a>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <span>
+                    © 2026 Virtual City Monitoring Platform
+                </span>
+
+                <span>
+                    Smart City Project
+                </span>
+
+            </div>
+
+        </footer>
+
+
+    </div>
+
+</main>
+
+
+
+<!-- =====================================================
+     TOOLTIP
+===================================================== -->
+
+<div id="tooltip">
+
+    <h3 id="tip-title"></h3>
+
+    <div id="tip-status"></div>
+
+    <p id="tip-info"></p>
+
+</div>
+
+<!-- =====================================================
+     REPORT ALERT MODAL
+===================================================== -->
+
+<div class="alert-modal-overlay" id="alertModal">
+
+    <div class="alert-modal">
+
+        <!-- HEADER -->
+
+        <div class="alert-modal-header">
+
+            <div>
+                <p class="section-eyebrow">
+                    CITY OPERATIONS
+                </p>
+
+                <h2>
+                    Report an Alert
+                </h2>
+
+                <p>
+                    Report an incident happening in the city.
+                </p>
+            </div>
+
+            <button
+                type="button"
+                class="alert-modal-close"
+                id="closeAlertModal">
+                ×
+            </button>
+
+        </div>
+
+
+        <!-- FORM -->
+
+        <form id="alertForm">
+
+            <!-- LOCATION -->
+
+            <div class="alert-form-group">
+
+                <label for="alertLocation">
+                    Location
+                </label>
+
+                <input
+                    type="text"
+                    id="alertLocation"
+                    name="location"
+                    placeholder="Enter location of the incident"
+                    required
+                >
+
+            </div>
+
+
+            <!-- INCIDENT TYPE -->
+
+            <div class="alert-form-group">
+
+                <label>
+                    Incident Type
+                </label>
+
+                <div class="incident-options">
+
+                    <!-- WARNING -->
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Traffic Jam"
+                        data-severity="Warning">
+
+                        <span>🚗</span>
+                        <span>Traffic Jam</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Road Block"
+                        data-severity="Warning">
+
+                        <span>🚧</span>
+                        <span>Road Block</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Water Issue"
+                        data-severity="Warning">
+
+                        <span>💧</span>
+                        <span>Water Issue</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Infrastructure Damage"
+                        data-severity="Warning">
+
+                        <span>🛠️</span>
+                        <span>Infrastructure Damage</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Traffic Signal Failure"
+                        data-severity="Warning">
+
+                        <span>🚦</span>
+                        <span>Traffic Signal Failure</span>
+
+                    </button>
+
+
+                    <!-- CRITICAL -->
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Accident"
+                        data-severity="Critical">
+
+                        <span>🚨</span>
+                        <span>Accident</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Fire"
+                        data-severity="Critical">
+
+                        <span>🔥</span>
+                        <span>Fire</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Power Failure"
+                        data-severity="Critical">
+
+                        <span>⚡</span>
+                        <span>Power Failure</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Security Issue"
+                        data-severity="Critical">
+
+                        <span>👮</span>
+                        <span>Security Issue</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Medical Emergency"
+                        data-severity="Critical">
+
+                        <span>🏥</span>
+                        <span>Medical Emergency</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Severe Weather"
+                        data-severity="Critical">
+
+                        <span>🌧️</span>
+                        <span>Severe Weather</span>
+
+                    </button>
+
+
+                    <!-- OTHER -->
+
+                    <button
+                        type="button"
+                        class="incident-option"
+                        data-type="Other"
+                        data-severity="Warning">
+
+                        <span>📢</span>
+                        <span>Other</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- DESCRIPTION -->
+
+            <div class="alert-form-group">
+
+                <label for="alertDescription">
+                    Description
+                    <span>(Optional)</span>
+                </label>
+
+                <textarea
+                    id="alertDescription"
+                    name="description"
+                    rows="4"
+                    placeholder="Provide additional information about the incident..."></textarea>
+
+            </div>
+
+
+            <!-- SELECTED INCIDENT -->
+
+            <div
+                class="selected-alert-info"
+                id="selectedAlertInfo">
+
+                <span>
+                    Selected incident:
+                </span>
+
+                <strong id="selectedAlertType">
+                    None
+                </strong>
+
+            </div>
+
+
+            <!-- BUTTONS -->
+
+            <div class="alert-modal-actions">
+
+                <button
+                    type="button"
+                    class="alert-cancel-btn"
+                    id="cancelAlert">
+
+                    Cancel
+
+                </button>
+
+
+                <button
+                    type="submit"
+                    class="alert-submit-btn"
+                    id="submitAlert">
+
+                    Report Alert
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- RESOLVE ALERT CONFIRMATION -->
+
+<div class="resolve-confirm-overlay" id="resolveConfirmOverlay">
+
+    <div class="resolve-confirm-modal">
+
+        <div class="resolve-confirm-header">
+
+            <div>
+
+                <p class="section-eyebrow">
+                    VIRTUAL CITY
+                </p>
+
+                <h2>
+                    Resolve Alert
+                </h2>
+
+            </div>
+
+            <button
+                type="button"
+                class="resolve-confirm-close"
+                id="closeResolveConfirm">
+
+                ×
+
+            </button>
+
+        </div>
+
+
+        <p class="resolve-confirm-message">
+
+            Are you sure you want to resolve this alert?
+
+        </p>
+
+
+        <div class="resolve-confirm-actions">
+
+            <button
+                type="button"
+                class="resolve-cancel-btn"
+                id="cancelResolveAlert">
+
+                Cancel
+
+            </button>
+
+
+            <button
+                type="button"
+                class="resolve-confirm-btn"
+                id="confirmResolveAlert">
+
+                Resolve Alert
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="alerts-popup-overlay"
+     id="alertsPopupOverlay">
+
+    <div class="alerts-popup">
+
+        <div class="alerts-popup-header">
+
+            <div>
+
+                <h2>
+                    Active Alerts
+                </h2>
+            </div>
+
+            <button
+                type="button"
+                id="closeAlertsPopup"
+                class="alerts-popup-close">
+                ×
+            </button>
+
+        </div>
+
+        <div
+            id="alertsPopupList"
+            class="alerts-popup-list">
+
+            <div class="alerts-popup-empty">
+
+                <span>✓</span>
+
+                <strong>
+                    No active alerts
+                </strong>
+
+                <small>
+                    All city systems are clear.
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script src="js/city.js"></script>
+
+
+</body>
+
+</html>
+
+<!-- SYSTEM NOTIFICATION -->
+
+<div
+    class="system-notification-overlay"
+    id="systemNotificationOverlay">
+
+    <div class="system-notification-modal">
+
+        <div class="system-notification-header">
+
+            <div>
+
+                <p class="section-eyebrow">
+                    VIRTUAL CITY
+                </p>
+
+                <h2 id="systemNotificationTitle">
+                    Notification
+                </h2>
+
+            </div>
+
+            <button
+                type="button"
+                class="system-notification-close"
+                id="systemNotificationClose">
+
+                ×
+
+            </button>
+
+        </div>
+
+
+        <p
+            class="system-notification-message"
+            id="systemNotificationMessage">
+        </p>
+
+
+        <div class="system-notification-actions">
+
+            <button
+                type="button"
+                class="system-notification-ok"
+                id="systemNotificationOk">
+
+                OK
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>

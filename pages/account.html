@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account | Virtual City</title><link rel="stylesheet" href="../css/auth.css">
+<style>
+    /* =========================================
+   DELETE ACCOUNT MODAL
+========================================= */
+
+.delete-modal-overlay {
+    position: fixed;
+    inset: 0;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(2, 10, 20, 0.78);
+
+    backdrop-filter: blur(6px);
+
+    z-index: 100000;
+}
+
+.delete-modal-overlay.active {
+    display: flex;
+}
+
+.delete-modal {
+    width: min(440px, 90%);
+
+    background: #0b1726;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+
+    border-radius: 16px;
+
+    padding: 26px;
+
+    box-shadow:
+        0 24px 70px rgba(0, 0, 0, 0.5);
+}
+
+.delete-modal-header {
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.delete-modal-header h2 {
+    margin: 6px 0 0;
+
+    color: #ffffff;
+
+    font-size: 21px;
+}
+
+.delete-modal-close {
+    width: 32px;
+    height: 32px;
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    border-radius: 8px;
+
+    background: rgba(255,255,255,.04);
+
+    color: #8da4bc;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+.delete-modal-close:hover {
+    color: #ffffff;
+}
+
+.delete-modal-text {
+    margin: 22px 0;
+
+    color: #aebfd0;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+.delete-password-input {
+    width: 100%;
+
+    height: 46px;
+
+    padding: 0 13px;
+
+    box-sizing: border-box;
+
+    border: 1px solid rgba(255,255,255,.12);
+
+    border-radius: 8px;
+
+    background: rgba(255,255,255,.04);
+
+    color: #ffffff;
+
+    outline: none;
+}
+
+.delete-password-input:focus {
+    border-color: #0ea5e9;
+}
+
+.delete-modal-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 22px;
+}
+
+.delete-cancel-button,
+.delete-continue-button,
+.delete-final-button {
+    padding: 10px 17px;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.delete-cancel-button {
+    border: 1px solid rgba(255,255,255,.10);
+
+    background: rgba(255,255,255,.04);
+
+    color: #aebfd0;
+}
+
+.delete-continue-button {
+    border: 1px solid #0ea5e9;
+
+    background: #0ea5e9;
+
+    color: #ffffff;
+}
+
+.delete-final-button {
+    border: 1px solid #f27882;
+
+    background: #f27882;
+
+    color: #ffffff;
+}
+
+.account-actions{display:flex;flex-direction:column;gap:12px;margin-top:24px}.danger-button{width:100%;height:49px;border:1px solid rgba(242,120,130,.35);border-radius:8px;background:rgba(242,120,130,.06);color:#f27882;font:600 12px inherit;cursor:pointer}.danger-button:hover{background:rgba(242,120,130,.12)}.account-info{padding:16px;border:1px solid rgba(120,180,220,.12);border-radius:10px;background:rgba(12,30,47,.45);color:#9bb1c6;font-size:12px;line-height:1.8}.account-info strong{display:block;color:#eaf5ff;font-size:15px}.danger-message{display:none}.danger-message.show{display:block}
+</style>
+</head>
+<body>
+<div class="auth-page">
+<a href="../city.html" class="back-home">← Back to City</a>
+<section class="auth-brand"><div class="brand-content">
+<a href="../city.html" class="brand-logo"><span>◈</span><div><strong>VIRTUAL CITY</strong><small>Monitoring Platform</small></div></a>
+<div class="brand-message"><span class="brand-tag">ACCOUNT MANAGEMENT</span><h1>Manage.<span>Secure.</span>Control.</h1><p>Manage your Virtual City account, sign out, or permanently remove your account.</p></div>
+</div></section>
+<section class="auth-form-section"><div class="auth-card">
+<div class="mobile-logo"><span>◈</span><div><strong>VIRTUAL CITY</strong><small>Monitoring Platform</small></div></div>
+<div class="form-heading"><span class="form-tag">YOUR ACCOUNT</span><h2>Account</h2><p>Manage your account settings.</p></div>
+<div class="account-info"><strong id="accountName">Loading...</strong><span id="accountEmail"></span></div>
+<div class="account-actions"><button class="submit-button" id="logoutButton">Sign Out <span>→</span></button><button class="danger-button" id="deleteButton">Delete Account</button></div>
+<div id="accountMessage" class="form-message" aria-live="polite"></div>
+
+
+
+<!-- DELETE ACCOUNT MODAL -->
+
+<div class="delete-modal-overlay" id="deleteModal">
+
+    <div class="delete-modal">
+
+        <div class="delete-modal-header">
+
+            <div>
+                <span class="form-tag">ACCOUNT SECURITY</span>
+
+                <h2 id="deleteModalTitle">
+                    Delete Account
+                </h2>
+            </div>
+
+            <button
+                type="button"
+                class="delete-modal-close"
+                id="deleteModalClose">
+                ×
+            </button>
+
+        </div>
+
+
+        <!-- PASSWORD STEP -->
+
+        <div id="deletePasswordStep">
+
+            <p class="delete-modal-text">
+                Enter your password to permanently delete your account.
+            </p>
+
+            <input
+                type="password"
+                id="deletePassword"
+                class="delete-password-input"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+            >
+
+            <div class="delete-modal-actions">
+
+                <button
+                    type="button"
+                    class="delete-cancel-button"
+                    id="deleteCancelButton">
+                    Cancel
+                </button>
+
+                <button
+                    type="button"
+                    class="delete-continue-button"
+                    id="deleteContinueButton">
+                    Continue
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONFIRMATION STEP -->
+
+        <div
+            id="deleteConfirmStep"
+            style="display:none;">
+
+            <p class="delete-modal-text">
+                This action permanently deletes your account and cannot be undone.
+            </p>
+
+            <div class="delete-modal-actions">
+
+                <button
+                    type="button"
+                    class="delete-cancel-button"
+                    id="deleteConfirmCancel">
+                    Cancel
+                </button>
+
+                <button
+                    type="button"
+                    class="delete-final-button"
+                    id="deleteFinalButton">
+                    Delete Account
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</div></section></div>
+</div></section></div>
+<script>
+async function loadAccount(){const r=await fetch('/api/me');const d=await r.json();if(!d.authenticated){location.href='login.html';return;}document.getElementById('accountName').textContent=d.user.full_name;document.getElementById('accountEmail').textContent=d.user.email;}
+loadAccount();
+document.getElementById('logoutButton').onclick=async()=>{const r=await fetch('/api/logout',{method:'POST'});const d=await r.json();location.href=d.redirect||'login.html';};
+const deleteButton =
+    document.getElementById('deleteButton');
+
+const deleteModal =
+    document.getElementById('deleteModal');
+
+const deletePassword =
+    document.getElementById('deletePassword');
+
+const deletePasswordStep =
+    document.getElementById('deletePasswordStep');
+
+const deleteConfirmStep =
+    document.getElementById('deleteConfirmStep');
+
+const deleteModalClose =
+    document.getElementById('deleteModalClose');
+
+const deleteCancelButton =
+    document.getElementById('deleteCancelButton');
+
+const deleteContinueButton =
+    document.getElementById('deleteContinueButton');
+
+const deleteConfirmCancel =
+    document.getElementById('deleteConfirmCancel');
+
+const deleteFinalButton =
+    document.getElementById('deleteFinalButton');
+
+
+/* OPEN DELETE MODAL */
+
+deleteButton.onclick = () => {
+
+    deleteModal.classList.add('active');
+
+    deletePasswordStep.style.display =
+        'block';
+
+    deleteConfirmStep.style.display =
+        'none';
+
+    deletePassword.value = '';
+
+    deletePassword.focus();
+
+};
+
+
+/* CLOSE MODAL */
+
+function closeDeleteModal() {
+
+    deleteModal.classList.remove('active');
+
+    deletePassword.value = '';
+
+    deletePasswordStep.style.display =
+        'block';
+
+    deleteConfirmStep.style.display =
+        'none';
+}
+
+
+/* CLOSE BUTTON */
+
+deleteModalClose.onclick =
+    closeDeleteModal;
+
+
+/* CANCEL BUTTON */
+
+deleteCancelButton.onclick =
+    closeDeleteModal;
+
+deleteConfirmCancel.onclick =
+    closeDeleteModal;
+
+
+/* CONTINUE */
+
+deleteContinueButton.onclick = () => {
+
+    const password =
+        deletePassword.value.trim();
+
+    if (!password) {
+
+        deletePassword.focus();
+
+        return;
+
+    }
+
+    deletePasswordStep.style.display =
+        'none';
+
+    deleteConfirmStep.style.display =
+        'block';
+
+};
+
+
+/* FINAL DELETE */
+
+deleteFinalButton.onclick = async () => {
+
+    const password =
+        deletePassword.value;
+
+    try {
+
+        const r = await fetch(
+            '/api/delete-account',
+            {
+                method: 'POST',
+
+                headers: {
+                    'Content-Type':
+                        'application/json'
+                },
+
+                body: JSON.stringify({
+                    password: password
+                })
+            }
+        );
+
+        const d = await r.json();
+
+        if (!r.ok) {
+
+            alert(
+                d.message ||
+                'Unable to delete account.'
+            );
+
+            return;
+        }
+
+        closeDeleteModal();
+
+        window.location.href =
+            d.redirect ||
+            '/pages/login.html';
+
+    } catch (error) {
+
+        console.error(
+            'Delete account error:',
+            error
+        );
+
+        alert(
+            'Unable to connect to the server.'
+        );
+
+    }
+
+};
+</script>
+</body></html>
